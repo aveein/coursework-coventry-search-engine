@@ -147,18 +147,26 @@ def fig_scheduler() -> str | None:
 
 
 def fig_eval() -> str | None:
+    """The ranker comparison figure.
+
+    Prefers the graded-judgement evaluation when the pool has been judged, and
+    otherwise renders the known-item evaluation, which is a real measurement
+    rather than a placeholder: the relevant document is fixed by construction, so
+    the figure never depends on a judgement that has not been made.
+    """
     judgements = Path("data/eval/judgements.json")
-    if not judgements.exists():
-        return ("no relevance judgements — run `python3 -m search.evaluate --pool`, "
-                "grade the pool by hand, then re-run this figure")
-    data = json.loads(judgements.read_text(encoding="utf-8"))
-    ungraded = [1 for docs in data["queries"].values()
-                for e in docs.values() if e.get("grade") is None]
-    if ungraded:
-        return f"{len(ungraded)} pooled documents are still ungraded — judge them first"
-    out = run_capture([PY, "-m", "search.evaluate"])
-    terminal_png(out, FIGURES / "eval_tfidf_bm25.png",
-                 title="bash — TF-IDF vs BM25F over the judged query set")
+    graded = False
+    if judgements.exists():
+        data = json.loads(judgements.read_text(encoding="utf-8"))
+        ungraded = [1 for docs in data["queries"].values()
+                    for e in docs.values() if e.get("grade") is None]
+        graded = not ungraded
+
+    parts = [run_capture([PY, "-m", "search.known_item"])]
+    if graded:
+        parts.append(run_capture([PY, "-m", "search.evaluate"]))
+    terminal_png("\n".join(parts), FIGURES / "eval_tfidf_bm25.png",
+                 title="bash — TF-IDF vs BM25F effectiveness")
     return None
 
 

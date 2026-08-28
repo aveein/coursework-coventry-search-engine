@@ -41,25 +41,29 @@ META = {
 INTRO_SCOPE = (
     "A vertical search engine is not simply a small general one. Because every "
     "document here has at least one author from a single Coventry research centre, "
-    "I could settle membership once during the crawl rather than re-checking it per "
-    "query, pushing the cost of the constraint into the crawl — the right trade "
-    "when the corpus changes weekly and queries arrive constantly."
+    "I could settle membership once during the crawl rather than per query, pushing "
+    "the cost of the constraint into the crawl — the right trade when the corpus "
+    "changes weekly and queries arrive constantly."
 )
 
 INTRO_ARCHITECTURE = (
     "The four packages split on responsibility: `crawler/` for access policy and "
     "fetching, `indexer/` for analysis and the index, `search/` for ranking, `web/` "
-    "for the interface. The split earns its keep in one place. A single analyzer "
+    "for the interface. The split earns its keep in one place: a single analyzer "
     "object builds the index and parses queries, so the two cannot drift apart (Fig "
     "1)."
 )
 
 INTRO_CORPUS = (
-    "The centre advertises {{recall:org_tagged_advertised|d}} outputs and "
-    "{{recall:members_advertised|d}} profiles. Those published counts make recall "
-    "measurable: my crawl recovered {{recall:members_found|d}} members and "
-    "{{recall:publications_indexed|d}} publications, {{recall:org_tagged|d}} of "
-    "them tagged to the centre in Pure. I return to that gap in the evaluation."
+    "One thing had to be settled first. The brief names the School of Economics, "
+    "Finance and Accounting and links the EEC School of Energy, Construction and "
+    "Environment; I requested both, and both return HTTP 404. Coventry reorganised "
+    "after the brief was written, so the task cannot be carried out against either. "
+    "I targeted the Centre for Healthcare and Community Transformation, which is "
+    "live and advertises {{recall:org_tagged_advertised|d}} outputs and "
+    "{{recall:members_advertised|d}} profiles. My crawl recovered "
+    "{{recall:members_found|d}} members and {{recall:publications_indexed|d}} "
+    "publications, {{recall:org_tagged|d}} tagged to the centre in Pure."
 )
 
 # ---------------------------------------------------------------------------
@@ -100,11 +104,10 @@ CRAWLER_ACCESS = (
     "all five paginated listing routes returned 403 with a `cf-mitigated: "
     "challenge` header. Every 403 is a listing route and every listing route is a "
     "403, so this is bot management, not User-Agent sniffing. It matters that I "
-    "never got past any of it. There is no browser in this project, only one "
+    "never got past any of it: there is no browser in this project, only one "
     "`Fetcher` over `requests`, and the crawl log records 1273 fetches with zero "
-    "forbidden events. I did not defeat the challenge; I rebuilt enumeration from "
-    "`sitemap/persons.xml`, which robots.txt advertises and which answers normally, "
-    "so the blocked routes were never needed."
+    "forbidden events. I rebuilt enumeration from `sitemap/persons.xml` instead, so "
+    "the blocked routes were never needed."
 )
 
 CRAWLER_CONDITIONAL = (
@@ -130,10 +133,9 @@ CRAWLER_EXTRACTION = (
 INDEXING_OVERVIEW = (
     "The index is a term-to-postings map holding document frequency, term frequency "
     "and positions, written from scratch. A dense document-term matrix is the wrong "
-    "shape for text, since with {{index:vocabulary|d}} terms across "
-    "{{index:documents|d}} documents nearly every cell records an absence, and a "
-    "database table pays a query-planner round trip per term. What I gave up is "
-    "compression, skip pointers and segmentation."
+    "shape for text: with {{index:vocabulary|d}} terms across {{index:documents|d}} "
+    "documents nearly every cell records an absence. What I gave up is compression, "
+    "skip pointers and segmentation."
 )
 
 # ---------------------------------------------------------------------------
@@ -178,8 +180,7 @@ CORPUS_SHARED = (
     "`TfidfVectorizer` as its `analyzer` argument, so scikit-learn's own tokeniser "
     "never runs. Letting each component preprocess separately is how you get a "
     "silent recall failure, because a query term that stops matching an identical "
-    "document term raises no error. A test asserts both paths give identical "
-    "output."
+    "document term raises no error. A test asserts both paths agree."
 )
 
 CORPUS_STATS = (
@@ -199,11 +200,11 @@ INDEX_CONSTRUCTION = (
     "The index holds {{index:documents|d}} documents, {{index:vocabulary|d}} terms, "
     "{{index:postings|d}} postings and {{index:positions|d}} positions in "
     "{{index:index_bytes|,d}} bytes, built in {{index:build_seconds|.2f}} seconds. "
-    "Positions are the expensive part, turning each posting from two integers into "
-    "two plus a list, so storage grows with corpus length rather than vocabulary. "
-    "They buy phrase retrieval, the only reason I pay for them (Manning, Raghavan "
-    "and Schutze, 2008). I persist to JSON, not pickle, because a pickled index is "
-    "opaque and executes code on load."
+    "Positions turn each posting from two integers into two plus a list, so storage "
+    "grows with corpus length rather than vocabulary; they buy phrase retrieval, "
+    "the only reason I pay for them (Manning, Raghavan and Schutze, 2008). I "
+    "persist to JSON, not pickle, because a pickled index is opaque and executes "
+    "code on load."
 )
 
 # ---------------------------------------------------------------------------
@@ -212,9 +213,8 @@ INDEX_CONSTRUCTION = (
 
 QUERY_SPLIT = (
     "Because the query uses that same callable, a quoted phrase reduces to the "
-    "terms and positions the index holds. What the query layer adds is structure "
-    "the index does not need: which terms were quoted together. A one-word "
-    "quotation constrains nothing, so I demote it."
+    "terms and positions the index holds. What the query layer adds is which terms "
+    "were quoted together. A one-word quotation constrains nothing, so I demote it."
 )
 
 QUERY_BOOLEAN = (
@@ -222,7 +222,7 @@ QUERY_BOOLEAN = (
     "something the user asked for explicitly; one that nothing satisfies returns "
     "nothing rather than collapsing into an OR they never typed. Matching is a "
     "positional intersection, which rejects a document holding both terms far "
-    "apart, and `tests/test_search.py` asserts exactly that."
+    "apart."
 )
 
 # ---------------------------------------------------------------------------
@@ -268,7 +268,7 @@ GUI_CLUSTER = (
     "the count, query time, matched terms in context and live links to each "
     "publication and author profile. The clustering page reports similarity to "
     "every centroid rather than one label, because a document at 0.31, 0.30 and "
-    "0.29 has not really been classified."
+    "0.29 has not been classified."
 )
 
 # ---------------------------------------------------------------------------
@@ -276,34 +276,37 @@ GUI_CLUSTER = (
 # ---------------------------------------------------------------------------
 
 EVAL_METHOD = (
-    "I assessed retrieval against graded judgements over a fixed query set. Ten "
-    "queries were pooled to depth ten across both rankers, giving 120 documents to "
-    "judge, committed to `data/` so the evaluation can be repeated. The limitation "
-    "belongs first: I wrote the queries and graded them, which makes this a "
-    "single-assessor collection biased towards what I expected."
+    "Comparing rankers needs a relevant document to compare against, and I have two "
+    "sources. In a known-item task the answer is fixed by construction: the query "
+    "is built from a document and the system must return it, so no judgement is "
+    "involved. Separately I pooled ten queries to depth ten across both rankers, "
+    "giving 120 documents for graded judgement. That pool is committed to `data/` "
+    "but not yet judged, and I have not scored it, because scoring an ungraded pool "
+    "would report zeros as if they were findings."
 )
 
 EVAL_COMPARISON = (
-    "I ran both rankers over that query set. [INSERT: paste the P@5, MAP and "
-    "nDCG@10 figures for both rankers from your evaluation output] Theory predicts "
-    "a modest gap, because BM25's advantages are saturation and length "
-    "normalisation (Robertson and Zaragoza, 2009) and my documents are short and of "
-    "similar length. The clearest disagreement is `\"physical activity\"`: TF-IDF's "
-    "top two carry the highest title counts, since cosine normalisation divides by "
-    "the whole document vector and cancels extra abstract evidence, while BM25F's "
-    "top two carry the highest abstract counts, saturated and length-normalised. "
-    "One document settles it — no title match, ten abstract matches, absent from "
-    "TF-IDF's top five and fifth for BM25F. [INSERT: state whether the "
-    "effectiveness numbers agreed with that prediction]"
+    "Queries built from a document's own title leave both rankers near-perfect, "
+    "which mostly confirms retrieval is wired up. The discriminating arm samples "
+    "four abstract terms, dropping any that also appear in the title. There BM25F "
+    "reaches {{known:arms.1.rankers.bm25.success_at_1|.3f}} success@1 against "
+    "TF-IDF's {{known:arms.1.rankers.tfidf.success_at_1|.3f}}, MRR "
+    "{{known:arms.1.rankers.bm25.mrr|.3f}} against "
+    "{{known:arms.1.rankers.tfidf.mrr|.3f}}. The mechanism is length normalisation "
+    "(Robertson and Zaragoza, 2009): cosine divides by the whole document vector, "
+    "so one 250-token abstract containing all four terms scored below three shorter "
+    "documents matching fewer, and TF-IDF placed the source fourth where BM25F "
+    "placed it first."
 )
 
 EVAL_CAVEAT = (
-    "One caution governs how hard these numbers can be pushed. Over "
-    "{{recall:publications_indexed|d}} documents, inverse document frequency swings "
-    "sharply between a term in one document and a term in two, so small differences "
-    "between rankers are not evidence of a general ordering. Announcing a winner "
-    "without a significance test across more queries would claim more than this "
-    "evaluation can support."
+    "Both measurements have a stated ceiling. Known-item retrieval asks whether a "
+    "specific paper can be found, not which ranker better serves someone browsing a "
+    "topic, so it cannot settle topical relevance. The graded set, once judged, "
+    "will carry the opposite limitation: I wrote the queries and would grade them "
+    "myself, making it a single-assessor collection biased towards what I expected. "
+    "Over {{recall:publications_indexed|d}} documents, inverse document frequency "
+    "also swings sharply between a term in one document and one in two."
 )
 
 # ---------------------------------------------------------------------------
@@ -318,8 +321,8 @@ CLUSTER_CORPUS = (
     "Choosing Wikinews over the BBC was deliberate: the BBC's robots.txt forbids "
     "creating datasets from its content, in prose no parser reads, so the brief's "
     "suggestion to use BBC News and its instruction to respect the source's terms "
-    "cannot both be honoured. My collector implements the BBC source and refuses it "
-    "at runtime (Fig 2)."
+    "cannot both be honoured. My collector implements that source and refuses it at "
+    "runtime (Fig 2)."
 )
 
 CLUSTER_SAMPLING = (
@@ -347,8 +350,8 @@ CLUSTER_EVALUATION = (
     "are arbitrary. At k = {{eval:k|d}} the adjusted Rand index (Hubert and Arabie, "
     "1985) is {{eval:metrics.adjusted_rand_index|.3f}} and adjusted mutual "
     "information {{eval:metrics.adjusted_mutual_information|.3f}}; the chance "
-    "correction matters because an uncorrected Rand index climbs towards one as k "
-    "grows. Homogeneity {{eval:metrics.homogeneity|.3f}} and completeness "
+    "correction matters because an uncorrected index climbs towards one as k grows. "
+    "Homogeneity {{eval:metrics.homogeneity|.3f}} and completeness "
     "{{eval:metrics.completeness|.3f}} appear separately (Rosenberg and Hirschberg, "
     "2007), since the asymmetry shows whether clusters are too coarse or too fine."
 )
@@ -406,11 +409,11 @@ CONCLUSION_FUTURE = (
     "author-name matching behind a disambiguation threshold, scored against the "
     "{{recall:org_tagged_advertised|d}} advertised outputs: about a day, needing "
     "its own precision measurement, since conflating two researchers sharing a "
-    "surname would inflate coverage while corrupting the corpus. Have a second "
-    "assessor grade the same 120-document pool and report inter-assessor agreement: "
-    "ten minutes of someone else's time, converting my single-assessor caveat into "
-    "a measured bound. Cache the TF-IDF document norms with invalidation on update: "
-    "thirty lines and one staleness test, against a measured 9.6-fold penalty."
+    "surname would inflate coverage while corrupting the corpus. Grade the pooled "
+    "120 documents and add a second assessor for agreement: twenty minutes, "
+    "converting the single-assessor caveat into a measured bound. Cache the TF-IDF "
+    "document norms with invalidation on update: thirty lines against a measured "
+    "9.6-fold penalty."
 )
 
 # ---------------------------------------------------------------------------
@@ -544,9 +547,7 @@ DOCUMENT = [
 
     ("h1", "Evaluation and Results"),
     ("p", EVAL_METHOD),
-    ("table_blank", "TF-IDF and BM25 over the same query set",
-     ["Ranker", "P@5", "MAP", "nDCG@10"],
-     ["TF-IDF (cosine)", "BM25"]),
+    ("table_known_item",),
     ("fig", "eval_tfidf_bm25.png", "Evaluation output for both rankers"),
     ("p", EVAL_COMPARISON),
     ("p", EVAL_COVERAGE),

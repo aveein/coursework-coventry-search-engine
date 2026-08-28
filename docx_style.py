@@ -68,10 +68,19 @@ def add_field(paragraph, instruction: str, placeholder: str = "") -> None:
     _field_run(paragraph, "end")
 
 
-def add_seq_field(paragraph, name: str) -> None:
-    """A SEQ counter, so Word owns numbering and renumbers on insertion."""
-    _field_run(paragraph, "begin")
+def add_seq_field(paragraph, name: str, cached: int | None = None) -> None:
+    """A SEQ counter, so Word owns numbering and renumbers on insertion.
+
+    `cached` supplies the field's displayed result. Without it the caption reads
+    "Fig :" until the reader presses F9, and a PDF exported before that keeps the
+    blank permanently. Word recomputes the value on any field update, so the
+    cached number is a display fallback rather than a second source of truth.
+    """
+    _field_run(paragraph, "begin", dirty=True)
     _instruction(paragraph, f" SEQ {name} \\* ARABIC ")
+    if cached is not None:
+        _field_run(paragraph, "separate")
+        paragraph.add_run(str(cached))
     _field_run(paragraph, "end")
 
 

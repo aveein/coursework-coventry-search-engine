@@ -65,6 +65,8 @@ RESULT_FILES = {
     "crawl": Path("data/results/crawl_summary.json"),
     "reteval": Path("data/results/retrieval_eval.json"),
     "recall": Path("data/results/corpus_recall.json"),
+    "known": Path("data/results/known_item.json"),
+    "target": Path("data/results/target_probe.json"),
 }
 
 TOKEN = re.compile(r"\{\{([a-z_]+):([A-Za-z0-9_.]+)(?:\|([^}]+))?\}\}")
@@ -187,7 +189,7 @@ def add_figure(document: Document, filename: str, caption: str, number: int) -> 
 
     figure_caption = document.add_paragraph(style="Caption")
     figure_caption.add_run("Fig ")
-    add_seq_field(figure_caption, "Fig")
+    add_seq_field(figure_caption, "Fig", cached=number)
     figure_caption.add_run(f": {caption}")
 
 
@@ -242,6 +244,29 @@ def add_comparison_table(document: Document, results: dict, name: str) -> None:
         cells = table.add_row().cells
         for index, (key, _, fmt) in enumerate(columns):
             cells[index].text = format(row[key], fmt) if fmt else str(row[key])
+    style_table(table)
+
+
+def add_known_item_table(document: Document, results: dict) -> None:
+    """The known-item effectiveness table, built from the real run."""
+    data = results.get("known")
+    if not data:
+        add_table_missing(document, "known-item evaluation", RESULT_FILES["known"])
+        return
+    table = document.add_table(rows=1, cols=6)
+    header_row(table, ["Query built from", "Ranker", "Queries", "Success@1",
+                       "Success@10", "MRR"])
+    for arm in data["arms"]:
+        label = ("the document's title" if arm["arm"] == "title"
+                 else f"{arm['terms']} abstract terms")
+        for ranker, stats in arm["rankers"].items():
+            cells = table.add_row().cells
+            cells[0].text = label
+            cells[1].text = "TF-IDF (cosine)" if ranker == "tfidf" else "BM25F"
+            cells[2].text = str(stats["queries"])
+            cells[3].text = format(stats["success_at_1"], ".3f")
+            cells[4].text = format(stats["success_at_10"], ".3f")
+            cells[5].text = format(stats["mrr"], ".3f")
     style_table(table)
 
 
@@ -373,6 +398,8 @@ def build(out_path: Path) -> None:
             add_contingency_table(document, results)
         elif kind == "table_comparison":
             add_comparison_table(document, results, element[1])
+        elif kind == "table_known_item":
+            add_known_item_table(document, results)
         elif kind == "table_ksweep":
             add_ksweep_table(document, results)
         elif kind == "table_blank":
