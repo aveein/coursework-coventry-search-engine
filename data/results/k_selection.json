@@ -1,0 +1,63 @@
+{
+  "representation": {
+    "name": "tfidf",
+    "weighting": "tfidf",
+    "min_df": 2,
+    "max_df": 0.5,
+    "sublinear_tf": true,
+    "use_idf": true,
+    "lsa_components": null
+  },
+  "random_state": 42,
+  "documents": 180,
+  "features": 3149,
+  "rows": [
+    {
+      "k": 2,
+      "inertia": 168.1017922550572,
+      "silhouette": 0.010859323362611167
+    },
+    {
+      "k": 3,
+      "inertia": 166.72294482250265,
+      "silhouette": 0.006840520430036707
+    },
+    {
+      "k": 4,
+      "inertia": 164.71607627716006,
+      "silhouette": 0.010877722069317997
+    },
+    {
+      "k": 5,
+      "inertia": 163.99784947044213,
+      "silhouette": 0.006842196589027987
+    },
+    {
+      "k": 6,
+      "inertia": 162.42824900310166,
+      "silhouette": 0.0074654216354693255
+    },
+    {
+      "k": 7,
+      "inertia": 161.25147501338876,
+      "silhouette": 0.01043516641989123
+    },
+    {
+      "k": 8,
+      "inertia": 159.80303291187357,
+      "silhouette": 0.003927850631587111
+    },
+    {
+      "k": 9,
+      "inertia": 158.55873419594957,
+      "silhouette": 0.010110036896519688
+    },
+    {
+      "k": 10,
+      "inertia": 157.0170369543247,
+      "silhouette": 0.01311227801313839
+    }
+  ],
+  "k_by_silhouette": 10,
+  "true_label_count": 3
+}

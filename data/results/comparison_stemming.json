@@ -1,0 +1,41 @@
+{
+  "comparison": "stemming",
+  "k": 3,
+  "documents": 180,
+  "random_state": 42,
+  "rows": [
+    {
+      "arm": "Porter stemming",
+      "features": 3149,
+      "adjusted_rand_index": 0.1851306832894841,
+      "normalised_mutual_information": 0.19059590449919706,
+      "adjusted_mutual_information": 0.1821735394149307,
+      "homogeneity": 0.19007747127683572,
+      "completeness": 0.19111717349250143,
+      "v_measure": 0.19059590449919706,
+      "silhouette_cosine": 0.006840520430036707
+    },
+    {
+      "arm": "no stemming",
+      "features": 4029,
+      "adjusted_rand_index": 0.06042467521951033,
+      "normalised_mutual_information": 0.1708885289070799,
+      "adjusted_mutual_information": 0.16047642436684112,
+      "homogeneity": 0.14395399633861208,
+      "completeness": 0.2102221790463966,
+      "v_measure": 0.1708885289070799,
+      "silhouette_cosine": 0.005362001210846471
+    },
+    {
+      "arm": "WordNet lemmatisation",
+      "features": 3285,
+      "adjusted_rand_index": 0.19590796473444247,
+      "normalised_mutual_information": 0.20217995524612742,
+      "adjusted_mutual_information": 0.1938639775318756,
+      "homogeneity": 0.20131242169453448,
+      "completeness": 0.20305499823804693,
+      "v_measure": 0.2021799552461274,
+      "silhouette_cosine": 0.006897462375998773
+    }
+  ]
+}

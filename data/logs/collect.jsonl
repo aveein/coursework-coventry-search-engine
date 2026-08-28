@@ -1,0 +1,125 @@
+{"run": "collect-1786554600", "t": 3.37, "event": "robots_parsed", "host": "www.bbc.co.uk", "crawl_delay": 1.0, "crawl_delay_source": "local default 1.0s (host states no Crawl-delay)", "prose_prohibitions": 5}
+{"run": "collect-1786554600", "t": 3.37, "event": "source_refused", "source": "BBC News", "reason": "host prohibits automated dataset creation in robots.txt prose: \"- No scraping, crawling, or systematic extraction of content\"; \"- No use of BBC content for training or fine-tuning AI models, including large language models (LLMs)\"; \"- No creating datasets from BBC content\"", "channel": "robots-prose"}
+{"run": "collect-1786554600", "event": "run_summary", "wall_seconds": 3.37}
+{"run": "collect-1786554613", "t": 3.318, "event": "robots_parsed", "host": "en.wikinews.org", "crawl_delay": 1.0, "crawl_delay_source": "local default 1.0s (host states no Crawl-delay)", "prose_prohibitions": 0}
+{"run": "collect-1786554613", "t": 7.124, "event": "category_read", "label": "economics", "candidates": 183}
+{"run": "collect-1786554613", "t": 7.125, "event": "category_read", "label": "entertainment", "candidates": 171}
+{"run": "collect-1786554613", "t": 7.125, "event": "category_read", "label": "politics", "candidates": 179}
+{"run": "collect-1786554613", "t": 7.126, "event": "ambiguous_excluded", "count": 27, "note": "titles appearing under more than one target category"}
+{"run": "collect-1786554613", "t": 7.512, "event": "category_collected", "label": "economics", "kept": 1}
+{"run": "collect-1786554613", "t": 11.563, "event": "category_collected", "label": "entertainment", "kept": 3}
+{"run": "collect-1786554613", "t": 15.633, "event": "category_collected", "label": "politics", "kept": 3}
+{"run": "collect-1786554613", "event": "run_summary", "wall_seconds": 15.64, "fetched": 10}
+{"run": "collect-1786554648", "t": 2.928, "event": "robots_parsed", "host": "en.wikinews.org", "crawl_delay": 1.0, "crawl_delay_source": "local default 1.0s (host states no Crawl-delay)", "prose_prohibitions": 0}
+{"run": "collect-1786554648", "t": 3.034, "event": "not_modified", "url": "https://en.wikinews.org/wiki/Category:Economy_and_business"}
+{"run": "collect-1786554648", "t": 3.034, "event": "category_unavailable", "url": "https://en.wikinews.org/wiki/Category:Economy_and_business", "reason": ""}
+{"run": "collect-1786554648", "t": 4.297, "event": "not_modified", "url": "https://en.wikinews.org/wiki/Category:Culture_and_entertainment"}
+{"run": "collect-1786554648", "t": 4.297, "event": "category_unavailable", "url": "https://en.wikinews.org/wiki/Category:Culture_and_entertainment", "reason": ""}
+{"run": "collect-1786554648", "t": 5.58, "event": "not_modified", "url": "https://en.wikinews.org/wiki/Category:Politics_and_conflicts"}
+{"run": "collect-1786554648", "t": 5.58, "event": "category_unavailable", "url": "https://en.wikinews.org/wiki/Category:Politics_and_conflicts", "reason": ""}
+{"run": "collect-1786554648", "t": 5.58, "event": "category_read", "label": "economics", "candidates": 0}
+{"run": "collect-1786554648", "t": 5.58, "event": "category_read", "label": "entertainment", "candidates": 0}
+{"run": "collect-1786554648", "t": 5.581, "event": "category_read", "label": "politics", "candidates": 0}
+{"run": "collect-1786554648", "t": 5.581, "event": "ambiguous_excluded", "count": 0, "note": "titles appearing under more than one target category"}
+{"run": "collect-1786554648", "t": 5.581, "event": "category_collected", "label": "economics", "kept": 0}
+{"run": "collect-1786554648", "t": 5.581, "event": "category_collected", "label": "entertainment", "kept": 0}
+{"run": "collect-1786554648", "t": 5.581, "event": "category_collected", "label": "politics", "kept": 0}
+{"run": "collect-1786554648", "event": "run_summary", "wall_seconds": 5.58, "not_modified": 3}
+{"run": "collect-1786554735", "t": 3.161, "event": "robots_parsed", "host": "en.wikinews.org", "crawl_delay": 1.0, "crawl_delay_source": "local default 1.0s (host states no Crawl-delay)", "prose_prohibitions": 0}
+{"run": "collect-1786554735", "t": 6.498, "event": "category_read", "label": "economics", "candidates": 183}
+{"run": "collect-1786554735", "t": 6.498, "event": "category_read", "label": "entertainment", "candidates": 171}
+{"run": "collect-1786554735", "t": 6.499, "event": "category_read", "label": "politics", "candidates": 179}
+{"run": "collect-1786554735", "t": 6.499, "event": "ambiguous_excluded", "count": 27, "note": "titles appearing under more than one target category"}
+{"run": "collect-1786554735", "t": 80.019, "event": "category_collected", "label": "economics", "kept": 60}
+{"run": "collect-1786554735", "t": 152.368, "event": "category_collected", "label": "entertainment", "kept": 60}
+{"run": "collect-1786554735", "t": 225.264, "event": "category_collected", "label": "politics", "kept": 60}
+{"run": "collect-1786554735", "event": "run_summary", "wall_seconds": 225.34, "fetched": 183}
+{"run": "collect-1786555313", "t": 3.286, "event": "robots_parsed", "host": "en.wikinews.org", "crawl_delay": 1.0, "crawl_delay_source": "local default 1.0s (host states no Crawl-delay)", "prose_prohibitions": 0}
+{"run": "collect-1786555313", "t": 3.381, "event": "not_modified", "url": "https://en.wikinews.org/wiki/Category:Economy_and_business", "body_recovered": true}
+{"run": "collect-1786555313", "t": 18.994, "event": "candidates_pooled", "category": "Category:Economy_and_business", "subcategories_read": 12, "unique_candidates": 481}
+{"run": "collect-1786555313", "t": 19.291, "event": "not_modified", "url": "https://en.wikinews.org/wiki/Category:Culture_and_entertainment", "body_recovered": true}
+{"run": "collect-1786555313", "t": 34.092, "event": "candidates_pooled", "category": "Category:Culture_and_entertainment", "subcategories_read": 12, "unique_candidates": 373}
+{"run": "collect-1786555313", "t": 34.731, "event": "not_modified", "url": "https://en.wikinews.org/wiki/Category:Politics_and_conflicts", "body_recovered": true}
+{"run": "collect-1786555313", "t": 49.863, "event": "candidates_pooled", "category": "Category:Politics_and_conflicts", "subcategories_read": 12, "unique_candidates": 384}
+{"run": "collect-1786555313", "t": 49.863, "event": "category_read", "label": "economics", "candidates": 481}
+{"run": "collect-1786555313", "t": 49.864, "event": "category_read", "label": "entertainment", "candidates": 373}
+{"run": "collect-1786555313", "t": 49.864, "event": "category_read", "label": "politics", "candidates": 384}
+{"run": "collect-1786555313", "t": 49.865, "event": "ambiguous_excluded", "count": 43, "note": "titles appearing under more than one target category"}
+{"run": "collect-1786555313", "t": 53.117, "event": "not_modified", "url": "https://en.wikinews.org/wiki/2009_was_worst_year_for_airlines,_says_International_Air_Transport_Association", "body_recovered": true}
+{"run": "collect-1786555313", "t": 55.584, "event": "not_modified", "url": "https://en.wikinews.org/wiki/Airbnb_announces_intent_to_remove_Israeli_West_Bank_settlement_property_listings", "body_recovered": true}
+{"run": "collect-1786555313", "t": 74.862, "event": "not_modified", "url": "https://en.wikinews.org/wiki/'Critical_safety_issue'_with_A380_engines", "body_recovered": true}
+{"run": "collect-1786555313", "t": 77.63, "event": "not_modified", "url": "https://en.wikinews.org/wiki/2,000_face_redundancy_at_English_steelworks", "body_recovered": true}
+{"run": "collect-1786555313", "t": 78.84, "event": "not_modified", "url": "https://en.wikinews.org/wiki/29_presumed_dead_after_second_explosion_at_New_Zealand_mine", "body_recovered": true}
+{"run": "collect-1786555313", "t": 86.485, "event": "not_modified", "url": "https://en.wikinews.org/wiki/93-year-old_Michigan_man_freezes_to_death_after_electric_company_limits_his_power_usage", "body_recovered": true}
+{"run": "collect-1786555313", "t": 113.061, "event": "not_modified", "url": "https://en.wikinews.org/wiki/50_Italian_parliamentarians_call_for_global_summit_for_%22a_new_financial_architecture%22", "body_recovered": true}
+{"run": "collect-1786555313", "t": 115.491, "event": "not_modified", "url": "https://en.wikinews.org/wiki/Air_France-KLM_interested_in_acquiring_Czech_Airlines", "body_recovered": true}
+{"run": "collect-1786555313", "t": 123.63, "event": "category_collected", "label": "economics", "kept": 60}
+{"run": "collect-1786555313", "t": 133.444, "event": "not_modified", "url": "https://en.wikinews.org/wiki/10_billionth_update_placed_on_social_networking_website_Twitter", "body_recovered": true}
+{"run": "collect-1786555313", "t": 158.202, "event": "not_modified", "url": "https://en.wikinews.org/wiki/2007-08_Aztec_Cup_Winter_Cyber_Games_in_Taiwan_starts_with_charity_and_competitiveness", "body_recovered": true}
+{"run": "collect-1786555313", "t": 167.796, "event": "not_modified", "url": "https://en.wikinews.org/wiki/2006_European_Chess_Championship_opens_in_Liverpool", "body_recovered": true}
+{"run": "collect-1786555313", "t": 173.949, "event": "not_modified", "url": "https://en.wikinews.org/wiki/'Family_Guy'_returns_to_US_television,_loses_in_ratings_to_'Housewives'", "body_recovered": true}
+{"run": "collect-1786555313", "t": 183.688, "event": "not_modified", "url": "https://en.wikinews.org/wiki/2006_Oscars_handed_out_at_Kodak_Theatre", "body_recovered": true}
+{"run": "collect-1786555313", "t": 184.949, "event": "not_modified", "url": "https://en.wikinews.org/wiki/'Expelled'_fair_use_upheld", "body_recovered": true}
+{"run": "collect-1786555313", "t": 187.125, "event": "not_modified", "url": "https://en.wikinews.org/wiki/100_turn_out_in_Orlando,_Florida_for_%22Anonymous%22_protest_against_Church_of_Scientology", "body_recovered": true}
+{"run": "collect-1786555313", "t": 190.478, "event": "not_modified", "url": "https://en.wikinews.org/wiki/'Invitational_Games_for_the_Deaf,_Taipei_2008'_Day_2_features_martial_art_events", "body_recovered": true}
+{"run": "collect-1786555313", "t": 194.314, "event": "not_modified", "url": "https://en.wikinews.org/wiki/2008_Juno_Award_nominees_announced", "body_recovered": true}
+{"run": "collect-1786555313", "t": 196.508, "event": "category_collected", "label": "entertainment", "kept": 60}
+{"run": "collect-1786555313", "t": 206.709, "event": "not_modified", "url": "https://en.wikinews.org/wiki/14_Indian,_Pakistani_pilgrims_killed_in_Iraq", "body_recovered": true}
+{"run": "collect-1786555313", "t": 210.467, "event": "not_modified", "url": "https://en.wikinews.org/wiki/11_policemen_dead_after_attack_by_Taliban", "body_recovered": true}
+{"run": "collect-1786555313", "t": 227.634, "event": "not_modified", "url": "https://en.wikinews.org/wiki/'Killing_Fields'_trial_for_S-21_chief_Duch_underway_in_Cambodia", "body_recovered": true}
+{"run": "collect-1786555313", "t": 228.891, "event": "not_modified", "url": "https://en.wikinews.org/wiki/112_year_old_joke_fools_political_activists_and_the_Associated_Press", "body_recovered": true}
+{"run": "collect-1786555313", "t": 238.114, "event": "not_modified", "url": "https://en.wikinews.org/wiki/'Twin_Towers'_warship_set_to_enter_New_York", "body_recovered": true}
+{"run": "collect-1786555313", "t": 239.131, "event": "not_modified", "url": "https://en.wikinews.org/wiki/17_hurt_in_southern_Thailand_blasts,_schools_closed", "body_recovered": true}
+{"run": "collect-1786555313", "t": 257.605, "event": "not_modified", "url": "https://en.wikinews.org/wiki/%22Civil_defence%22_thwarts_Israeli_air_strike_on_Gaza_refugee_camp", "body_recovered": true}
+{"run": "collect-1786555313", "t": 258.941, "event": "not_modified", "url": "https://en.wikinews.org/wiki/'Scooter'_Libby_jail_sentence_commuted_by_US_President_George_Bush", "body_recovered": true}
+{"run": "collect-1786555313", "t": 268.857, "event": "not_modified", "url": "https://en.wikinews.org/wiki/15_confirmed_dead_after_Iraq_bombing", "body_recovered": true}
+{"run": "collect-1786555313", "t": 271.163, "event": "category_collected", "label": "politics", "kept": 60}
+{"run": "collect-1786555313", "event": "run_summary", "wall_seconds": 271.23, "not_modified": 29, "fetched": 190}
+{"run": "collect-1786556160", "t": 3.65, "event": "robots_parsed", "host": "en.wikinews.org", "crawl_delay": 1.0, "crawl_delay_source": "local default 1.0s (host states no Crawl-delay)", "prose_prohibitions": 0}
+{"run": "collect-1786556160", "t": 3.743, "event": "not_modified", "url": "https://en.wikinews.org/wiki/Category:Companies", "body_recovered": true}
+{"run": "collect-1786556160", "t": 6.987, "event": "not_modified", "url": "https://en.wikinews.org/wiki/Category:Bankruptcy", "body_recovered": true}
+{"run": "collect-1786556160", "t": 13.381, "event": "not_modified", "url": "https://en.wikinews.org/wiki/Category:Antitrust", "body_recovered": true}
+{"run": "collect-1786556160", "t": 19.281, "event": "not_modified", "url": "https://en.wikinews.org/wiki/Category:2008_financial_crisis", "body_recovered": true}
+{"run": "collect-1786556160", "t": 19.439, "event": "candidates_pooled", "categories": 14, "subcategories_read": 0, "unique_candidates": 432}
+{"run": "collect-1786556160", "t": 28.651, "event": "not_modified", "url": "https://en.wikinews.org/wiki/Category:Art", "body_recovered": true}
+{"run": "collect-1786556160", "t": 31.169, "event": "not_modified", "url": "https://en.wikinews.org/wiki/Category:Anime", "body_recovered": true}
+{"run": "collect-1786556160", "t": 33.637, "event": "not_modified", "url": "https://en.wikinews.org/wiki/Category:Acting", "body_recovered": true}
+{"run": "collect-1786556160", "t": 34.77, "event": "not_modified", "url": "https://en.wikinews.org/wiki/Category:Awards", "body_recovered": true}
+{"run": "collect-1786556160", "t": 38.659, "event": "candidates_pooled", "categories": 14, "subcategories_read": 0, "unique_candidates": 947}
+{"run": "collect-1786556160", "t": 52.792, "event": "candidates_pooled", "categories": 12, "subcategories_read": 0, "unique_candidates": 703}
+{"run": "collect-1786556160", "t": 52.793, "event": "category_read", "label": "economics", "candidates": 432}
+{"run": "collect-1786556160", "t": 52.793, "event": "category_read", "label": "entertainment", "candidates": 947}
+{"run": "collect-1786556160", "t": 52.793, "event": "category_read", "label": "politics", "candidates": 703}
+{"run": "collect-1786556160", "t": 52.795, "event": "ambiguous_excluded", "count": 45, "note": "titles appearing under more than one target category"}
+{"run": "collect-1786556160", "t": 117.141, "event": "not_modified", "url": "https://en.wikinews.org/wiki/WTO_calls_meeting_on_trade_finance_and_economic_crisis", "body_recovered": true}
+{"run": "collect-1786556160", "t": 124.227, "event": "category_collected", "label": "economics", "kept": 60}
+{"run": "collect-1786556160", "t": 142.009, "event": "not_modified", "url": "https://en.wikinews.org/wiki/AOL_to_launch_online_TV_service", "body_recovered": true}
+{"run": "collect-1786556160", "t": 157.308, "event": "not_modified", "url": "https://en.wikinews.org/wiki/Actor_Ryan_Thomas_involved_in_car_crash_in_Manchester,_England", "body_recovered": true}
+{"run": "collect-1786556160", "t": 181.475, "event": "not_modified", "url": "https://en.wikinews.org/wiki/ABC's_%22Alias%22_to_end_run_in_May_2006", "body_recovered": true}
+{"run": "collect-1786556160", "t": 186.519, "event": "not_modified", "url": "https://en.wikinews.org/wiki/'Gangnam_Style'_becomes_most_watched_YouTube_video_ever", "body_recovered": true}
+{"run": "collect-1786556160", "t": 190.17, "event": "not_modified", "url": "https://en.wikinews.org/wiki/'Earned_It'_earns_The_Weeknd_his_first_Grammy", "body_recovered": true}
+{"run": "collect-1786556160", "t": 196.399, "event": "not_modified", "url": "https://en.wikinews.org/wiki/2025_Queens_World_Film_Festival_features_filmmakers_breakfast_and_ceremony_honoring_Warrington_Hudlin", "body_recovered": true}
+{"run": "collect-1786556160", "t": 199.221, "event": "category_collected", "label": "entertainment", "kept": 60}
+{"run": "collect-1786556160", "t": 227.058, "event": "not_modified", "url": "https://en.wikinews.org/wiki/ACLU_President_Strossen_on_religion,_drugs,_guns_and_impeaching_George_Bush", "body_recovered": true}
+{"run": "collect-1786556160", "t": 263.083, "event": "not_modified", "url": "https://en.wikinews.org/wiki/Creator_of_website_satirizing_Glenn_Beck_on_winning_domain_name_case", "body_recovered": true}
+{"run": "collect-1786556160", "t": 273.524, "event": "not_modified", "url": "https://en.wikinews.org/wiki/'Stop_being_so_damn_respectful'_say_free_speech_supporters_in_London", "body_recovered": true}
+{"run": "collect-1786556160", "t": 273.67, "event": "category_collected", "label": "politics", "kept": 60}
+{"run": "collect-1786556160", "event": "run_summary", "wall_seconds": 273.75, "not_modified": 18, "fetched": 203, "too_short": 1}
+{"run": "collect-1787156133", "t": 6.543, "event": "robots_parsed", "host": "www.bbc.co.uk", "crawl_delay": 1.0, "crawl_delay_source": "local default 1.0s (host states no Crawl-delay)", "prose_prohibitions": 5}
+{"run": "collect-1787156133", "t": 6.544, "event": "source_refused", "source": "BBC News", "reason": "host prohibits automated dataset creation in robots.txt prose: \"- No scraping, crawling, or systematic extraction of content\"; \"- No use of BBC content for training or fine-tuning AI models, including large language models (LLMs)\"; \"- No creating datasets from BBC content\"", "channel": "robots-prose"}
+{"run": "collect-1787156133", "event": "run_summary", "wall_seconds": 6.54}
+{"run": "collect-1787157053", "t": 2.175, "event": "robots_parsed", "host": "www.bbc.co.uk", "crawl_delay": 1.0, "crawl_delay_source": "local default 1.0s (host states no Crawl-delay)", "prose_prohibitions": 5}
+{"run": "collect-1787157053", "t": 2.176, "event": "source_refused", "source": "BBC News", "reason": "host prohibits automated dataset creation in robots.txt prose: \"- No scraping, crawling, or systematic extraction of content\"; \"- No use of BBC content for training or fine-tuning AI models, including large language models (LLMs)\"; \"- No creating datasets from BBC content\"", "channel": "robots-prose"}
+{"run": "collect-1787157053", "event": "run_summary", "wall_seconds": 2.18}
+{"run": "collect-1787157106", "t": 2.4, "event": "robots_parsed", "host": "www.bbc.co.uk", "crawl_delay": 1.0, "crawl_delay_source": "local default 1.0s (host states no Crawl-delay)", "prose_prohibitions": 5}
+{"run": "collect-1787157106", "t": 2.401, "event": "source_refused", "source": "BBC News", "reason": "host prohibits automated dataset creation in robots.txt prose: \"- No scraping, crawling, or systematic extraction of content\"; \"- No use of BBC content for training or fine-tuning AI models, including large language models (LLMs)\"; \"- No creating datasets from BBC content\"", "channel": "robots-prose"}
+{"run": "collect-1787157106", "event": "run_summary", "wall_seconds": 2.4}
+{"run": "collect-1787162669", "t": 2.372, "event": "robots_parsed", "host": "www.bbc.co.uk", "crawl_delay": 1.0, "crawl_delay_source": "local default 1.0s (host states no Crawl-delay)", "prose_prohibitions": 5}
+{"run": "collect-1787162669", "t": 2.373, "event": "source_refused", "source": "BBC News", "reason": "host prohibits automated dataset creation in robots.txt prose: \"- No scraping, crawling, or systematic extraction of content\"; \"- No use of BBC content for training or fine-tuning AI models, including large language models (LLMs)\"; \"- No creating datasets from BBC content\"", "channel": "robots-prose"}
+{"run": "collect-1787162669", "event": "run_summary", "wall_seconds": 2.37}
+{"run": "collect-1787854127", "t": 4.384, "event": "robots_parsed", "host": "www.bbc.co.uk", "crawl_delay": 1.0, "crawl_delay_source": "local default 1.0s (host states no Crawl-delay)", "prose_prohibitions": 5}
+{"run": "collect-1787854127", "t": 4.385, "event": "source_refused", "source": "BBC News", "reason": "host prohibits automated dataset creation in robots.txt prose: \"- No scraping, crawling, or systematic extraction of content\"; \"- No use of BBC content for training or fine-tuning AI models, including large language models (LLMs)\"; \"- No creating datasets from BBC content\"", "channel": "robots-prose"}
+{"run": "collect-1787854127", "event": "run_summary", "wall_seconds": 4.39}
+{"run": "collect-1787854181", "t": 2.742, "event": "robots_parsed", "host": "www.bbc.co.uk", "crawl_delay": 1.0, "crawl_delay_source": "local default 1.0s (host states no Crawl-delay)", "prose_prohibitions": 5}
+{"run": "collect-1787854181", "t": 2.743, "event": "source_refused", "source": "BBC News", "reason": "host prohibits automated dataset creation in robots.txt prose: \"- No scraping, crawling, or systematic extraction of content\"; \"- No use of BBC content for training or fine-tuning AI models, including large language models (LLMs)\"; \"- No creating datasets from BBC content\"", "channel": "robots-prose"}
+{"run": "collect-1787854181", "event": "run_summary", "wall_seconds": 2.74}

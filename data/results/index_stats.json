@@ -1,0 +1,25 @@
+{
+  "documents": 201,
+  "tombstones": 0,
+  "vocabulary": 5444,
+  "vocabulary_by_field": {
+    "title": 999,
+    "abstract": 4059,
+    "authors": 1362,
+    "keywords": 73
+  },
+  "postings": 26406,
+  "positions": 37158,
+  "mean_field_length": {
+    "title": 12.07,
+    "abstract": 152.27,
+    "authors": 13.61,
+    "keywords": 6.92
+  },
+  "added": 0,
+  "updated": 0,
+  "unchanged": 201,
+  "tombstoned_this_run": 0,
+  "build_seconds": 0.702,
+  "index_bytes": 2844066
+}

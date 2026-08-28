@@ -1,0 +1,25 @@
+{
+  "documents": 201,
+  "queries": 10,
+  "repeats": 20,
+  "rankers": {
+    "tfidf": {
+      "median_ms": 244.66,
+      "max_ms": 738.13,
+      "min_ms": 31.85,
+      "p95_ms": 556.03,
+      "first_call_median_ms": 269.41,
+      "first_call_max_ms": 505.45,
+      "samples": 200
+    },
+    "bm25": {
+      "median_ms": 25.55,
+      "max_ms": 63.56,
+      "min_ms": 8.2,
+      "p95_ms": 36.63,
+      "first_call_median_ms": 28.03,
+      "first_call_max_ms": 37.3,
+      "samples": 200
+    }
+  }
+}

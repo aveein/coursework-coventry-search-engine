@@ -1,0 +1,30 @@
+{
+  "comparison": "algorithm",
+  "k": 3,
+  "documents": 180,
+  "random_state": 42,
+  "rows": [
+    {
+      "arm": "k-means",
+      "features": 3149,
+      "adjusted_rand_index": 0.1851306832894841,
+      "normalised_mutual_information": 0.19059590449919706,
+      "adjusted_mutual_information": 0.1821735394149307,
+      "homogeneity": 0.19007747127683572,
+      "completeness": 0.19111717349250143,
+      "v_measure": 0.19059590449919706,
+      "silhouette_cosine": 0.006840520430036707
+    },
+    {
+      "arm": "agglomerative (cosine, average)",
+      "features": 3149,
+      "adjusted_rand_index": 0.00016756424157323238,
+      "normalised_mutual_information": 0.02030962243753166,
+      "adjusted_mutual_information": -0.000508388949652031,
+      "homogeneity": 0.012307238513508787,
+      "completeness": 0.058063602907400744,
+      "v_measure": 0.02030962243753166,
+      "silhouette_cosine": 0.012667287263639708
+    }
+  ]
+}

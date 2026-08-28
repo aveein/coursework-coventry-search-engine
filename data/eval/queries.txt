@@ -1,0 +1,14 @@
+# Query set for the TF-IDF vs BM25F comparison. One query per line; '#' comments ignored.
+# These are starting points chosen because they return results against the crawled
+# corpus. EDIT THEM: the query set should reflect what you would actually ask this
+# collection, and you are the one who has to defend it in the report.
+mental health
+community health intervention
+"physical activity"
+nursing education
+patient safety
+midwifery leadership
+qualitative study
+"mental health" young people
+health inequalities
+workplace stress

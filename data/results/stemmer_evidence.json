@@ -1,0 +1,82 @@
+{
+  "porter_vocab": 5444,
+  "unstemmed_vocab": 7349,
+  "per_query": [
+    {
+      "query": "mental health",
+      "porter": 86,
+      "none": 86,
+      "gain": 0
+    },
+    {
+      "query": "community health intervention",
+      "porter": 139,
+      "none": 131,
+      "gain": 8
+    },
+    {
+      "query": "\"physical activity\"",
+      "porter": 22,
+      "none": 21,
+      "gain": 1
+    },
+    {
+      "query": "nursing education",
+      "porter": 51,
+      "none": 39,
+      "gain": 12
+    },
+    {
+      "query": "patient safety",
+      "porter": 60,
+      "none": 47,
+      "gain": 13
+    },
+    {
+      "query": "midwifery leadership",
+      "porter": 12,
+      "none": 12,
+      "gain": 0
+    },
+    {
+      "query": "qualitative study",
+      "porter": 127,
+      "none": 114,
+      "gain": 13
+    },
+    {
+      "query": "\"mental health\" young people",
+      "porter": 7,
+      "none": 7,
+      "gain": 0
+    },
+    {
+      "query": "health inequalities",
+      "porter": 81,
+      "none": 81,
+      "gain": 0
+    },
+    {
+      "query": "workplace stress",
+      "porter": 11,
+      "none": 9,
+      "gain": 2
+    }
+  ],
+  "best_query": "patient safety",
+  "only_with_stemming": [
+    "are-copd-self-management-mobile-applications-effective-a-systemat",
+    "co-creating-a-digital-resource-to-support-smartwatch-use-in-copd-",
+    "left-atrium-incisure-curvature-an-indicator-for-predicting-atrial",
+    "occupational-therapists-experiences-of-community-seating-provisio",
+    "perceived-acceptability-of-space-for-copd-as-a-maintenance-option",
+    "physiotherapy-provision-and-practice-a-european-intensive-care-un-3",
+    "pmnet-a-probability-map-based-scaled-network-for-breast-cancer-di",
+    "the-influence-of-risk-factor-modification-on-atrial-fibrillation-",
+    "to-what-extent-can-screening-for-hypertension-using-acute-in-hosp",
+    "towards-evidence-based-vital-sign-reference-ranges-centile-charts",
+    "tracking-recovery-an-up-to-date-overview-of-wearable-sensors-in-h",
+    "underpinning-the-neurological-source-of-executive-function-follow",
+    "what-happens-after-violence-and-abuse-from-patients"
+  ]
+}

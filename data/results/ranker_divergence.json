@@ -1,0 +1,192 @@
+[
+  {
+    "query": "\"physical activity\"",
+    "unshared": 2,
+    "displacement": 8,
+    "tfidf": [
+      "associations-of-parental-physical-activity-and-physical-fitness-w",
+      "physical-activity-and-exercise-for-the-management-of-polycystic-o",
+      "why-they-do-not-move-an-explainable-machine-learning-analysis-of-",
+      "examining-the-use-of-glucose-and-physical-activity-self-monitorin",
+      "physical-activity-trust-and-research-participation-among-men-from"
+    ],
+    "bm25": [
+      "why-they-do-not-move-an-explainable-machine-learning-analysis-of-",
+      "examining-the-use-of-glucose-and-physical-activity-self-monitorin",
+      "associations-of-parental-physical-activity-and-physical-fitness-w",
+      "physical-activity-and-exercise-for-the-management-of-polycystic-o",
+      "do-playgrounds-help-develop-childrens-fundamental-movement-skills"
+    ]
+  },
+  {
+    "query": "patient safety",
+    "unshared": 10,
+    "displacement": 0,
+    "tfidf": [
+      "key-principles-for-rehabilitation-of-critically-ill-patients-with",
+      "what-happens-after-violence-and-abuse-from-patients",
+      "defining-a-diaphragm-focused-and-patient-acceptable-inspiratory-m",
+      "evaluation-of-the-professional-nurse-advocates-role-in-quality-im",
+      "exploring-staff-experiences-and-perceptions-of-patient-perpetrate-2"
+    ],
+    "bm25": [
+      "psychosis-and-bipolar-disorder-a-multisite-evaluation-of-the-unit",
+      "international-expert-consensus-on-surgery-for-type-2-diabetes-mel",
+      "dietetic-management-of-hyperkalemia-in-chronic-kidney-disease-an-",
+      "exploring-post-event-strategies-for-workplace-violence-affecting-",
+      "physical-activity-trust-and-research-participation-among-men-from"
+    ]
+  },
+  {
+    "query": "community health intervention",
+    "unshared": 6,
+    "displacement": 1,
+    "tfidf": [
+      "approaches-for-community-intervention-and-research-priority-setti",
+      "the-effectiveness-of-community-sports-interventions-on-childrens-",
+      "management-led-interventions-for-workplace-stress-and-mental-heal",
+      "changes-in-binge-eating-symptoms-following-an-online-community-ba",
+      "behavioural-determinants-of-dietary-selfmanagement-in-chronic-kid"
+    ],
+    "bm25": [
+      "approaches-for-community-intervention-and-research-priority-setti",
+      "management-led-interventions-for-workplace-stress-and-mental-heal",
+      "30-day-readmission-risk-after-hip-fracture-a-qualitative-study-in",
+      "effects-of-a-peer-support-lifestyle-intervention-on-diabetes-inci",
+      "understanding-the-implementation-of-kidney-supportive-care-interv"
+    ]
+  },
+  {
+    "query": "midwifery leadership",
+    "unshared": 2,
+    "displacement": 5,
+    "tfidf": [
+      "characteristics-of-strong-midwifery-leaders-and-enablers-of-stron",
+      "teaching-and-interconnecting-research-and-evidence-based-practice",
+      "gender-inclusive-language-in-midwifery-and-perinatal-services-a-g",
+      "strategies-for-implementing-research-inspired-teaching-in-higher-",
+      "exploring-midwives-and-nurse-midwives-professional-identity-and-h"
+    ],
+    "bm25": [
+      "characteristics-of-strong-midwifery-leaders-and-enablers-of-stron",
+      "gender-inclusive-language-in-midwifery-and-perinatal-services-a-g",
+      "exploring-midwives-and-nurse-midwives-professional-identity-and-h",
+      "teaching-and-interconnecting-research-and-evidence-based-practice",
+      "defining-research-inspired-teaching-and-introducing-a-research-in"
+    ]
+  },
+  {
+    "query": "qualitative study",
+    "unshared": 6,
+    "displacement": 1,
+    "tfidf": [
+      "exploring-staff-experiences-and-perceptions-of-patient-perpetrate-2",
+      "qualitative-analysis-framework-and-interpretation-of-large-qualit",
+      "quali-find-qualitative-analysis-framework-and-interpretation-of-d",
+      "stakeholder-experiences-of-rehabilitation-for-adults-with-complex",
+      "strategies-for-implementing-research-inspired-teaching-in-higher-"
+    ],
+    "bm25": [
+      "a-digital-yoga-based-pause-grow-reflect-intervention-for-postgrad",
+      "exploring-staff-experiences-and-perceptions-of-patient-perpetrate-2",
+      "collectively-committing-to-what-is-interesting-in-qualitative-res",
+      "physical-activity-sedentary-behaviour-and-screen-time-amongst-cul",
+      "strategies-for-implementing-research-inspired-teaching-in-higher-"
+    ]
+  },
+  {
+    "query": "health inequalities",
+    "unshared": 4,
+    "displacement": 3,
+    "tfidf": [
+      "approaches-for-community-intervention-and-research-priority-setti",
+      "could-extended-reality-haptics-be-used-in-health-care-education-a",
+      "understanding-the-experiences-of-people-who-have-postural-orthost",
+      "a-novel-framework-to-assess-clinical-information-in-digital-healt",
+      "a-button-that-tells-your-boss-youre-unhappy-why-mental-health-wea"
+    ],
+    "bm25": [
+      "approaches-for-community-intervention-and-research-priority-setti",
+      "understanding-the-experiences-of-people-who-have-postural-orthost",
+      "transition-time-between-long-term-conditions-among-childbearing-w",
+      "could-extended-reality-haptics-be-used-in-health-care-education-a",
+      "unleashing-the-health-policy-a-computation-approach-step-by-step"
+    ]
+  },
+  {
+    "query": "nursing education",
+    "unshared": 4,
+    "displacement": 0,
+    "tfidf": [
+      "teaching-and-interconnecting-research-and-evidence-based-practice",
+      "strategies-for-implementing-research-inspired-teaching-in-higher-",
+      "led-nursing-placements-in-england-evaluating-impact-and-implement",
+      "evaluating-the-implementation-and-impact-of-new-models-of-nursing",
+      "could-extended-reality-haptics-be-used-in-health-care-education-a"
+    ],
+    "bm25": [
+      "teaching-and-interconnecting-research-and-evidence-based-practice",
+      "strategies-for-implementing-research-inspired-teaching-in-higher-",
+      "a-higher-education-institutions-response-to-the-nmc-standards-for",
+      "evaluating-the-implementation-and-impact-of-new-models-of-nursing",
+      "understanding-the-relationship-between-the-sustainability-of-the-"
+    ]
+  },
+  {
+    "query": "mental health",
+    "unshared": 2,
+    "displacement": 0,
+    "tfidf": [
+      "management-led-interventions-for-workplace-stress-and-mental-heal",
+      "a-button-that-tells-your-boss-youre-unhappy-why-mental-health-wea",
+      "canvas-to-change-a-pilot-study-exploring-experiences-of-a-creativ",
+      "a-cross-sectional-study-of-postgraduate-students-mental-well-bein",
+      "evaluating-national-training-provision-in-psychological-therapies"
+    ],
+    "bm25": [
+      "management-led-interventions-for-workplace-stress-and-mental-heal",
+      "a-button-that-tells-your-boss-youre-unhappy-why-mental-health-wea",
+      "canvas-to-change-a-pilot-study-exploring-experiences-of-a-creativ",
+      "a-cross-sectional-study-of-postgraduate-students-mental-well-bein",
+      "psychosis-and-bipolar-disorder-a-multisite-evaluation-of-the-unit"
+    ]
+  },
+  {
+    "query": "\"mental health\" young people",
+    "unshared": 0,
+    "displacement": 2,
+    "tfidf": [
+      "canvas-to-change-empowering-young-people-into-adulthood-a-mixed-m",
+      "canvas-to-change-a-pilot-study-exploring-experiences-of-a-creativ",
+      "psychosis-and-bipolar-disorder-a-multisite-evaluation-of-the-unit",
+      "feasibility-and-preliminary-findings-of-the-digital-self-manageme",
+      "self-directed-versus-peer-supported-digital-self-management-progr"
+    ],
+    "bm25": [
+      "canvas-to-change-empowering-young-people-into-adulthood-a-mixed-m",
+      "canvas-to-change-a-pilot-study-exploring-experiences-of-a-creativ",
+      "feasibility-and-preliminary-findings-of-the-digital-self-manageme",
+      "psychosis-and-bipolar-disorder-a-multisite-evaluation-of-the-unit",
+      "self-directed-versus-peer-supported-digital-self-management-progr"
+    ]
+  },
+  {
+    "query": "workplace stress",
+    "unshared": 0,
+    "displacement": 2,
+    "tfidf": [
+      "management-led-interventions-for-workplace-stress-and-mental-heal",
+      "exploring-post-event-strategies-for-workplace-violence-affecting-",
+      "a-cross-sectional-study-of-postgraduate-students-mental-well-bein",
+      "real-world-evaluation-of-at-home-cranial-electrotherapy-stimulati",
+      "evaluating-the-implementation-and-impact-of-new-models-of-nursing"
+    ],
+    "bm25": [
+      "management-led-interventions-for-workplace-stress-and-mental-heal",
+      "a-cross-sectional-study-of-postgraduate-students-mental-well-bein",
+      "exploring-post-event-strategies-for-workplace-violence-affecting-",
+      "real-world-evaluation-of-at-home-cranial-electrotherapy-stimulati",
+      "evaluating-the-implementation-and-impact-of-new-models-of-nursing"
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "corpus": {
+    "members": 117,
+    "candidate_publications": 205,
+    "publications_indexed": 201,
+    "publications_rejected": 4,
+    "with_year": 201,
+    "with_abstract": 176,
+    "mean_authors": 6.31,
+    "linked_author_profiles": 359
+  },
+  "run": {
+    "run": "crawl-1787155578",
+    "event": "run_summary",
+    "wall_seconds": 7025.8,
+    "not_modified": 14,
+    "fetched": 1273,
+    "publications_indexed": 201,
+    "publications_rejected": 4
+  }
+}

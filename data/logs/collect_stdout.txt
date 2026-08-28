@@ -1,0 +1,58 @@
+robots_parsed {'host': 'en.wikinews.org', 'crawl_delay': 1.0, 'crawl_delay_source': 'local default 1.0s (host states no Crawl-delay)', 'prose_prohibitions': 0}
+not_modified {'url': 'https://en.wikinews.org/wiki/Category:Companies', 'body_recovered': True}
+not_modified {'url': 'https://en.wikinews.org/wiki/Category:Bankruptcy', 'body_recovered': True}
+not_modified {'url': 'https://en.wikinews.org/wiki/Category:Antitrust', 'body_recovered': True}
+not_modified {'url': 'https://en.wikinews.org/wiki/Category:2008_financial_crisis', 'body_recovered': True}
+candidates_pooled {'categories': 14, 'subcategories_read': 0, 'unique_candidates': 432}
+not_modified {'url': 'https://en.wikinews.org/wiki/Category:Art', 'body_recovered': True}
+not_modified {'url': 'https://en.wikinews.org/wiki/Category:Anime', 'body_recovered': True}
+not_modified {'url': 'https://en.wikinews.org/wiki/Category:Acting', 'body_recovered': True}
+not_modified {'url': 'https://en.wikinews.org/wiki/Category:Awards', 'body_recovered': True}
+candidates_pooled {'categories': 14, 'subcategories_read': 0, 'unique_candidates': 947}
+candidates_pooled {'categories': 12, 'subcategories_read': 0, 'unique_candidates': 703}
+category_read {'label': 'economics', 'candidates': 432}
+category_read {'label': 'entertainment', 'candidates': 947}
+category_read {'label': 'politics', 'candidates': 703}
+ambiguous_excluded {'count': 45, 'note': 'titles appearing under more than one target category'}
+not_modified {'url': 'https://en.wikinews.org/wiki/WTO_calls_meeting_on_trade_finance_and_economic_crisis', 'body_recovered': True}
+category_collected {'label': 'economics', 'kept': 60}
+not_modified {'url': 'https://en.wikinews.org/wiki/AOL_to_launch_online_TV_service', 'body_recovered': True}
+not_modified {'url': 'https://en.wikinews.org/wiki/Actor_Ryan_Thomas_involved_in_car_crash_in_Manchester,_England', 'body_recovered': True}
+not_modified {'url': "https://en.wikinews.org/wiki/ABC's_%22Alias%22_to_end_run_in_May_2006", 'body_recovered': True}
+not_modified {'url': "https://en.wikinews.org/wiki/'Gangnam_Style'_becomes_most_watched_YouTube_video_ever", 'body_recovered': True}
+not_modified {'url': "https://en.wikinews.org/wiki/'Earned_It'_earns_The_Weeknd_his_first_Grammy", 'body_recovered': True}
+not_modified {'url': 'https://en.wikinews.org/wiki/2025_Queens_World_Film_Festival_features_filmmakers_breakfast_and_ceremony_honoring_Warrington_Hudlin', 'body_recovered': True}
+category_collected {'label': 'entertainment', 'kept': 60}
+not_modified {'url': 'https://en.wikinews.org/wiki/ACLU_President_Strossen_on_religion,_drugs,_guns_and_impeaching_George_Bush', 'body_recovered': True}
+not_modified {'url': 'https://en.wikinews.org/wiki/Creator_of_website_satirizing_Glenn_Beck_on_winning_domain_name_case', 'body_recovered': True}
+not_modified {'url': "https://en.wikinews.org/wiki/'Stop_being_so_damn_respectful'_say_free_speech_supporters_in_London", 'body_recovered': True}
+category_collected {'label': 'politics', 'kept': 60}
+
+=== corpus ===
+{
+  "documents": 180,
+  "labels": {
+    "economics": 60,
+    "entertainment": 60,
+    "politics": 60
+  },
+  "mean_words": 380.5,
+  "min_words": 43,
+  "max_words": 4819,
+  "sources": [
+    "Wikinews"
+  ],
+  "licences": [
+    "CC BY 2.5"
+  ]
+}
+
+=== crawl run ===
+{
+  "run": "collect-1786556160",
+  "event": "run_summary",
+  "wall_seconds": 273.75,
+  "not_modified": 18,
+  "fetched": 203,
+  "too_short": 1
+}

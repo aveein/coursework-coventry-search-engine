@@ -1,0 +1,178 @@
+robots_parsed {'host': 'pureportal.coventry.ac.uk', 'crawl_delay': 5.0, 'crawl_delay_source': 'robots.txt Crawl-delay 5s', 'prose_prohibitions': 0}
+not_modified {'url': 'https://pureportal.coventry.ac.uk/sitemap.xml', 'body_recovered': True}
+sitemap_index_read {'person_shards': 1}
+not_modified {'url': 'https://pureportal.coventry.ac.uk/sitemap/persons.xml', 'body_recovered': True}
+sitemap_shard_read {'url': 'https://pureportal.coventry.ac.uk/sitemap/persons.xml', 'urls': 1080}
+person_enumeration_started {'candidates': 1080}
+not_modified {'url': 'https://pureportal.coventry.ac.uk/en/persons/joseph-whitehouse-2/', 'body_recovered': True}
+not_modified {'url': 'https://pureportal.coventry.ac.uk/en/persons/rhitankar-saha-roy/', 'body_recovered': True}
+not_modified {'url': 'https://pureportal.coventry.ac.uk/en/persons/lizzie-sells/', 'body_recovered': True}
+not_modified {'url': 'https://pureportal.coventry.ac.uk/en/persons/dhanushka-sandaruwan-marukku-kankanamalage-don/', 'body_recovered': True}
+not_modified {'url': 'https://pureportal.coventry.ac.uk/en/persons/catherine-chinthia-fiorenza/', 'body_recovered': True}
+not_modified {'url': 'https://pureportal.coventry.ac.uk/en/persons/ilman-harun/', 'body_recovered': True}
+not_modified {'url': 'https://pureportal.coventry.ac.uk/en/persons/shalika-atlas/', 'body_recovered': True}
+not_modified {'url': 'https://pureportal.coventry.ac.uk/en/persons/laura-anne-pirret/', 'body_recovered': True}
+not_modified {'url': 'https://pureportal.coventry.ac.uk/en/persons/joshua-james-skinner/', 'body_recovered': True}
+not_modified {'url': 'https://pureportal.coventry.ac.uk/en/persons/esme-mary-benjamin/', 'body_recovered': True}
+not_modified {'url': 'https://pureportal.coventry.ac.uk/en/persons/stephanie-eilish-mcpherson-brown/', 'body_recovered': True}
+not_modified {'url': 'https://pureportal.coventry.ac.uk/en/persons/omar-abdulla/', 'body_recovered': True}
+enumeration_progress {'scanned': 100, 'total': 1080, 'members': 0}
+member_found {'name': 'Shujana Keraudren', 'slug': 'shujana-keraudren', 'outputs_linked': 0}
+member_found {'name': 'Albert Amagyei', 'slug': 'albert-amagyei', 'outputs_linked': 1}
+enumeration_progress {'scanned': 200, 'total': 1080, 'members': 2}
+member_found {'name': 'Szabolcs Tibor Pallagi', 'slug': 'szabolcs-tibor-pallagi', 'outputs_linked': 0}
+enumeration_progress {'scanned': 300, 'total': 1080, 'members': 3}
+enumeration_progress {'scanned': 400, 'total': 1080, 'members': 3}
+enumeration_progress {'scanned': 500, 'total': 1080, 'members': 3}
+member_found {'name': 'Elizabeth Gerdes', 'slug': 'elizabeth-gerdes', 'outputs_linked': 0}
+enumeration_progress {'scanned': 600, 'total': 1080, 'members': 4}
+member_found {'name': 'Angel Magar', 'slug': 'angel-magar-2', 'outputs_linked': 0}
+member_found {'name': 'Alex Dorgan', 'slug': 'alex-dorgan', 'outputs_linked': 0}
+member_found {'name': 'Winnie Tong', 'slug': 'winnie-tong', 'outputs_linked': 0}
+member_found {'name': 'Stuart Cocksedge', 'slug': 'stuart-cocksedge', 'outputs_linked': 3}
+member_found {'name': 'Michael Taggart', 'slug': 'michael-taggart', 'outputs_linked': 0}
+member_found {'name': 'Riann Sherratt', 'slug': 'riann-sherratt-3', 'outputs_linked': 0}
+member_found {'name': 'Yuhang Xu', 'slug': 'yuhang-xu', 'outputs_linked': 5}
+member_found {'name': 'Jack Steven Carr', 'slug': 'jack-steven-carr', 'outputs_linked': 5}
+member_found {'name': 'Hayley Wright', 'slug': 'hayley-wright', 'outputs_linked': 5}
+member_found {'name': 'Gemma Pearce', 'slug': 'gemma-pearce', 'outputs_linked': 6}
+member_found {'name': 'Abidemi Funmi Adegaye', 'slug': 'abidemi-funmi-adegaye', 'outputs_linked': 0}
+member_found {'name': 'Robyn Tapp', 'slug': 'robyn-tapp', 'outputs_linked': 5}
+member_found {'name': 'Maria Tariq', 'slug': 'maria-tariq-2', 'outputs_linked': 4}
+enumeration_progress {'scanned': 700, 'total': 1080, 'members': 17}
+member_found {'name': 'Ksenija Maravic Da Silva', 'slug': 'ksenija-maravic-da-silva', 'outputs_linked': 5}
+member_found {'name': 'David McWilliams', 'slug': 'david-mcwilliams', 'outputs_linked': 5}
+member_found {'name': 'Nikki Holliday', 'slug': 'nikki-holliday', 'outputs_linked': 5}
+member_found {'name': 'Grace Carter', 'slug': 'grace-carter', 'outputs_linked': 5}
+member_found {'name': 'Yang Sun', 'slug': 'yang-sun', 'outputs_linked': 0}
+member_found {'name': 'Behzad Ali Shah', 'slug': 'behzad-ali-shah', 'outputs_linked': 1}
+member_found {'name': 'Sharnay Botha', 'slug': 'sharnay-botha', 'outputs_linked': 0}
+member_found {'name': 'Hafsah Qaiser', 'slug': 'hafsah-qaiser', 'outputs_linked': 2}
+member_found {'name': "Lorna O'Doherty", 'slug': 'lorna-odoherty', 'outputs_linked': 5}
+member_found {'name': 'Lara Vella', 'slug': 'lara-vella', 'outputs_linked': 3}
+member_found {'name': 'Sadia Hassan', 'slug': 'sadia-hassan', 'outputs_linked': 0}
+member_found {'name': 'Irine Anna Benny', 'slug': 'irine-anna-benny', 'outputs_linked': 0}
+member_found {'name': 'Rinkee Verma', 'slug': 'rinkee-verma', 'outputs_linked': 0}
+member_found {'name': 'Soyoung Kim', 'slug': 'soyoung-kim', 'outputs_linked': 2}
+member_found {'name': 'Dana Sammut', 'slug': 'dana-sammut', 'outputs_linked': 5}
+member_found {'name': 'Sana Nasir', 'slug': 'sana-nasir', 'outputs_linked': 0}
+member_found {'name': 'Lingya Yu', 'slug': 'lingya-yu', 'outputs_linked': 0}
+member_found {'name': 'Thomasina Amy Charlish', 'slug': 'thomasina-amy-charlish', 'outputs_linked': 0}
+member_found {'name': 'Sama Nemati', 'slug': 'sama-nemati', 'outputs_linked': 0}
+member_found {'name': 'Prerita Joshi Pandeya', 'slug': 'prerita-joshi-pandeya', 'outputs_linked': 0}
+member_found {'name': 'Nazia Afreen', 'slug': 'nazia-afreen', 'outputs_linked': 0}
+member_found {'name': 'Andy Winter', 'slug': 'andy-winter', 'outputs_linked': 0}
+member_found {'name': 'Samuel Ato Gyasi Otabir', 'slug': 'samuel-ato-gyasi-otabir', 'outputs_linked': 0}
+member_found {'name': 'Jinu Mathew', 'slug': 'jinu-mathew', 'outputs_linked': 1}
+member_found {'name': 'Maxine Whelan', 'slug': 'maxine-whelan', 'outputs_linked': 5}
+member_found {'name': 'Eleanor Lutman-White', 'slug': 'eleanor-lutman-white', 'outputs_linked': 5}
+member_found {'name': 'Mehmoona Tariq', 'slug': 'mehmoona-tariq', 'outputs_linked': 0}
+member_found {'name': 'Uri Arta Ramadhani', 'slug': 'uri-arta-ramadhani', 'outputs_linked': 1}
+member_found {'name': 'Lucy Cairns', 'slug': 'lucy-cairns-2', 'outputs_linked': 0}
+member_found {'name': 'Xiaofei Zhang', 'slug': 'xiaofei-zhang', 'outputs_linked': 1}
+member_found {'name': 'Suman Sharma Paudel', 'slug': 'suman-sharma-paudel', 'outputs_linked': 0}
+member_found {'name': 'Muhammad Sharjeel Farzad', 'slug': 'muhammad-sharjeel-farzad', 'outputs_linked': 0}
+member_found {'name': 'Chalani Lasanthika Thalaowita Lekamlage', 'slug': 'chalani-lasanthika-thalaowita-lekamlage', 'outputs_linked': 2}
+member_found {'name': 'Shriya Marahatta', 'slug': 'shriya-marahatta', 'outputs_linked': 1}
+member_found {'name': 'Monica Shrestha', 'slug': 'monica-shrestha', 'outputs_linked': 0}
+member_found {'name': 'Jihane Fatr', 'slug': 'jihane-fatr', 'outputs_linked': 0}
+member_found {'name': "Niamh O'Loughlin", 'slug': 'niamh-oloughlin', 'outputs_linked': 2}
+member_found {'name': 'Elena Bini', 'slug': 'elena-bini', 'outputs_linked': 0}
+member_found {'name': 'William Pattison', 'slug': 'william-pattison', 'outputs_linked': 5}
+member_found {'name': 'Alexandra Kirby', 'slug': 'alexandra-kirby', 'outputs_linked': 5}
+member_found {'name': 'Deepa Muthu Krishnan', 'slug': 'deepa-muthu-krishnan', 'outputs_linked': 0}
+member_found {'name': 'Marc Gilbey', 'slug': 'marc-gilbey-2', 'outputs_linked': 3}
+member_found {'name': 'Gabrielle Edwards-Clark', 'slug': 'gabrielle-edwards-clark', 'outputs_linked': 0}
+member_found {'name': 'Lucy Silvester', 'slug': 'lucy-silvester', 'outputs_linked': 3}
+enumeration_progress {'scanned': 800, 'total': 1080, 'members': 61}
+member_found {'name': 'Hira Shahid', 'slug': 'hira-shahid', 'outputs_linked': 4}
+member_found {'name': 'Jennifer Godber', 'slug': 'jennifer-godber', 'outputs_linked': 2}
+member_found {'name': 'Khamis Al-alawy', 'slug': 'khamis-al-alawy', 'outputs_linked': 5}
+member_found {'name': 'Satveer Kaur Bhella', 'slug': 'satveer-kaur-bhella', 'outputs_linked': 1}
+member_found {'name': 'Bethany Louise Probert', 'slug': 'bethany-louise-probert', 'outputs_linked': 1}
+member_found {'name': 'Celine Brookes-Smith', 'slug': 'celine-brookes-smith', 'outputs_linked': 3}
+member_found {'name': 'Ellen Bennett', 'slug': 'ellen-bennett', 'outputs_linked': 2}
+member_found {'name': 'Rachael Cleveland-Doxford', 'slug': 'rachael-cleveland-doxford', 'outputs_linked': 0}
+member_found {'name': 'Juliana Samson', 'slug': 'juliana-samson-samson', 'outputs_linked': 5}
+member_found {'name': 'Jason Roscoe', 'slug': 'jason-roscoe', 'outputs_linked': 0}
+member_found {'name': 'Elizabeth Jane Ewing', 'slug': 'elizabeth-jane-ewing', 'outputs_linked': 0}
+member_found {'name': 'Md. Johirul Islam', 'slug': 'md-johirul-islam', 'outputs_linked': 0}
+member_found {'name': 'Sarah West', 'slug': 'sarah-west-2', 'outputs_linked': 5}
+member_found {'name': 'Sobia Ambreen', 'slug': 'sobia-ambreen', 'outputs_linked': 2}
+member_found {'name': 'Nakul Chandan', 'slug': 'nakul-chandan', 'outputs_linked': 3}
+member_found {'name': 'Christine Duffy', 'slug': 'christine-duffy', 'outputs_linked': 1}
+member_found {'name': 'Lauren Bell', 'slug': 'lauren-bell-2', 'outputs_linked': 5}
+member_found {'name': 'Sima Rezai', 'slug': 'sima-rezai', 'outputs_linked': 0}
+member_found {'name': 'Fatimah Oluwayemisi Amusa-Yusuf', 'slug': 'fatimah-oluwayemisi-amusa-yusuf', 'outputs_linked': 0}
+member_found {'name': 'Puja Lama', 'slug': 'puja-lama', 'outputs_linked': 0}
+member_found {'name': 'Timilehin Oyefeso', 'slug': 'timilehin-oyefeso', 'outputs_linked': 0}
+member_found {'name': 'Brent Robbins', 'slug': 'brent-robbins', 'outputs_linked': 1}
+member_found {'name': 'Prince Amoh', 'slug': 'prince-amoh', 'outputs_linked': 1}
+member_found {'name': 'Professor for Nursing Practice Liz Deutsch', 'slug': 'liz-lees-deutsch', 'outputs_linked': 5}
+enumeration_progress {'scanned': 900, 'total': 1080, 'members': 85}
+member_found {'name': 'Ala Szczepura', 'slug': 'szczepura-szczepura', 'outputs_linked': 5}
+member_found {'name': 'Sally Abbott', 'slug': 'sally-abbott', 'outputs_linked': 5}
+member_found {'name': 'Petra Wark', 'slug': 'petra-wark', 'outputs_linked': 5}
+member_found {'name': 'Dingchang Zheng', 'slug': 'dingchang-zheng-2', 'outputs_linked': 5}
+member_found {'name': 'Syed Aziz Shah', 'slug': 'syed-aziz-shah', 'outputs_linked': 5}
+member_found {'name': 'Professor Deborah Lycett, PhD', 'slug': 'deborah-lycett', 'outputs_linked': 5}
+member_found {'name': 'Andy Turner', 'slug': 'andy-turner', 'outputs_linked': 5}
+member_found {'name': 'Ruth D. Postlethwaite', 'slug': 'ruth-d-postlethwaite', 'outputs_linked': 5}
+member_found {'name': 'Lissi Scholer', 'slug': 'lissi-scholer', 'outputs_linked': 0}
+member_found {'name': 'Gamze Nedzhipoglu', 'slug': 'gamze-nedzhipoglu', 'outputs_linked': 0}
+member_found {'name': 'Adel Ghorbani', 'slug': 'adel-ghorbani', 'outputs_linked': 0}
+member_found {'name': 'Tsz Sing Wong', 'slug': 'tsz-sing-wong', 'outputs_linked': 0}
+enumeration_progress {'scanned': 1000, 'total': 1080, 'members': 97}
+member_found {'name': 'Anna Higo', 'slug': 'anna-higo', 'outputs_linked': 5}
+member_found {'name': 'Hesam Ghiasvand', 'slug': 'hesam-ghiasvand', 'outputs_linked': 5}
+member_found {'name': 'Michael Duncan', 'slug': 'michael-duncan', 'outputs_linked': 5}
+member_found {'name': 'Emma Claire Brangwin', 'slug': 'emma-claire-brangwin', 'outputs_linked': 5}
+member_found {'name': 'Aiesha Wright', 'slug': 'aiesha-wright', 'outputs_linked': 1}
+member_found {'name': 'Ogechi Ohadomere', 'slug': 'ogechi-ohadomere-2', 'outputs_linked': 4}
+member_found {'name': 'Sara Arouch', 'slug': 'sara-arouch', 'outputs_linked': 0}
+member_found {'name': 'Milja Leiviska', 'slug': 'milja-leiviska', 'outputs_linked': 3}
+member_found {'name': 'Amy Louise Morton', 'slug': 'amy-louise-morton', 'outputs_linked': 1}
+member_found {'name': 'Shan Ouyang', 'slug': 'shan-ouyang', 'outputs_linked': 0}
+member_found {'name': 'Sally Pezaro', 'slug': 'sally-pezaro', 'outputs_linked': 5}
+member_found {'name': 'Leisa Katherine Anderton', 'slug': 'leisa-katherine-anderton', 'outputs_linked': 0}
+member_found {'name': 'Samantha Heslop', 'slug': 'samantha-heslop', 'outputs_linked': 0}
+member_found {'name': 'Bushra Zaidi', 'slug': 'bushra-zaidi-2', 'outputs_linked': 3}
+member_found {'name': 'Chloe Elizabeth Harvey-Ward', 'slug': 'chloe-elizabeth-harvey-ward', 'outputs_linked': 0}
+member_found {'name': 'Eem Munawaroh', 'slug': 'eem-munawaroh', 'outputs_linked': 1}
+member_found {'name': 'Lynsey Guy', 'slug': 'lynsey-guy', 'outputs_linked': 0}
+member_found {'name': 'Agnieszka Lewko', 'slug': 'agnieszka-lewko', 'outputs_linked': 5}
+member_found {'name': 'Bethany Alice Hall', 'slug': 'bethany-alice-hall', 'outputs_linked': 2}
+member_found {'name': 'Adeniyi Fagbamigbe', 'slug': 'adeniyi-fagbamigbe', 'outputs_linked': 5}
+person_enumeration_finished {'scanned': 1080, 'members': 117}
+publication_candidates {'count': 205}
+rejected_no_member_author {'url': 'https://pureportal.coventry.ac.uk/en/publications/roux-en-y-gastric-bypass-adjustable-gastric-banding-or-sleeve-gas/', 'title': 'Roux-en-Y gastric bypass, adjustable gastric banding, or sleeve gastrectomy for '}
+rejected_no_member_author {'url': 'https://pureportal.coventry.ac.uk/en/publications/burden-of-375-diseases-and-injuries-risk-attributable-burden-of-8/', 'title': 'Burden of 375 diseases and injuries, risk-attributable burden of 88 risk factors'}
+rejected_no_member_author {'url': 'https://pureportal.coventry.ac.uk/en/publications/changing-life-expectancy-in-european-countries-19902021-a-subanal/', 'title': 'Changing life expectancy in European countries 1990–2021: a subanalysis of cause'}
+rejected_no_member_author {'url': 'https://pureportal.coventry.ac.uk/en/publications/characterising-acute-and-chronic-care-needs-insights-from-the-glo/', 'title': 'Characterising acute and chronic care needs: insights from the Global Burden of '}
+crawl-delay in use: 5.0s (robots.txt Crawl-delay 5s)
+
+members found: 117
+candidate publications: 205
+
+=== corpus ===
+{
+  "members": 117,
+  "candidate_publications": 205,
+  "publications_indexed": 201,
+  "publications_rejected": 4,
+  "with_year": 201,
+  "with_abstract": 176,
+  "mean_authors": 6.31,
+  "linked_author_profiles": 359
+}
+
+=== crawl run ===
+{
+  "run": "crawl-1787155578",
+  "event": "run_summary",
+  "wall_seconds": 7025.8,
+  "not_modified": 14,
+  "fetched": 1273,
+  "publications_indexed": 201,
+  "publications_rejected": 4
+}

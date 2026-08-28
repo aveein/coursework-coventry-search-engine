@@ -1,0 +1,116 @@
+{
+  "user_agent": "STW7071CEM-coursework/1.0 (Coventry University MSc coursework; +avin@allstar.com.np)",
+  "crawl_delay": 5.0,
+  "crawl_delay_source": "robots.txt Crawl-delay 5s",
+  "transport": "requests.Session over plain HTTP; no browser or rendering engine",
+  "routes": [
+    {
+      "label": "robots.txt",
+      "path": "/robots.txt",
+      "class": "policy",
+      "status": 200,
+      "cf_mitigated": "",
+      "bytes": 134,
+      "transport": "requests (plain HTTP)"
+    },
+    {
+      "label": "sitemap index",
+      "path": "/sitemap.xml",
+      "class": "enumeration",
+      "status": 200,
+      "cf_mitigated": "",
+      "bytes": 3348,
+      "transport": "requests (plain HTTP)"
+    },
+    {
+      "label": "sitemap persons shard",
+      "path": "/sitemap/persons.xml",
+      "class": "enumeration",
+      "status": 200,
+      "cf_mitigated": "",
+      "bytes": 213412,
+      "transport": "requests (plain HTTP)"
+    },
+    {
+      "label": "organisation landing page",
+      "path": "/en/organisations/centre-for-healthcare-and-community-transformation/",
+      "class": "detail",
+      "status": 200,
+      "cf_mitigated": "",
+      "bytes": 117827,
+      "transport": "requests (plain HTTP)"
+    },
+    {
+      "label": "organisation network page",
+      "path": "/en/organisations/centre-for-healthcare-and-community-transformation/network/",
+      "class": "detail",
+      "status": 200,
+      "cf_mitigated": "",
+      "bytes": 34145,
+      "transport": "requests (plain HTTP)"
+    },
+    {
+      "label": "person detail page",
+      "path": "/en/persons/david-mcwilliams/",
+      "class": "detail",
+      "status": 200,
+      "cf_mitigated": "",
+      "bytes": 140648,
+      "transport": "requests (plain HTTP)"
+    },
+    {
+      "label": "publication detail page",
+      "path": "/en/publications/management-led-interventions-for-workplace-stress-and-mental-heal/",
+      "class": "detail",
+      "status": 200,
+      "cf_mitigated": "",
+      "bytes": 64725,
+      "transport": "requests (plain HTTP)"
+    },
+    {
+      "label": "organisation PERSONS listing",
+      "path": "/en/organisations/centre-for-healthcare-and-community-transformation/persons/",
+      "class": "listing",
+      "status": 403,
+      "cf_mitigated": "challenge",
+      "bytes": 5964,
+      "transport": "requests (plain HTTP)"
+    },
+    {
+      "label": "organisation PUBLICATIONS listing",
+      "path": "/en/organisations/centre-for-healthcare-and-community-transformation/publications/",
+      "class": "listing",
+      "status": 403,
+      "cf_mitigated": "challenge",
+      "bytes": 5979,
+      "transport": "requests (plain HTTP)"
+    },
+    {
+      "label": "organisation publications, page 2",
+      "path": "/en/organisations/centre-for-healthcare-and-community-transformation/publications/?page=1",
+      "class": "listing",
+      "status": 403,
+      "cf_mitigated": "challenge",
+      "bytes": 6036,
+      "transport": "requests (plain HTTP)"
+    },
+    {
+      "label": "person publications listing",
+      "path": "/en/persons/david-mcwilliams/publications/",
+      "class": "listing",
+      "status": 403,
+      "cf_mitigated": "challenge",
+      "bytes": 5816,
+      "transport": "requests (plain HTTP)"
+    },
+    {
+      "label": "site-wide publications listing",
+      "path": "/en/publications/",
+      "class": "listing",
+      "status": 403,
+      "cf_mitigated": "challenge",
+      "bytes": 5699,
+      "transport": "requests (plain HTTP)"
+    }
+  ]
+}

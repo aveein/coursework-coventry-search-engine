@@ -1,0 +1,746 @@
+{
+  "_instructions": "Set every 'grade' to 0 (not relevant), 1 (relevant) or 2 (highly relevant). Judge on the publication itself, not on where it was ranked. Leave nothing null.",
+  "pool_depth": 10,
+  "queries": {
+    "mental health": {
+      "management-led-interventions-for-workplace-stress-and-mental-heal": {
+        "title": "Management-led interventions for workplace stress and mental health of academic staff in higher education: A systematic review",
+        "year": 2021,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/management-led-interventions-for-workplace-stress-and-mental-heal/",
+        "grade": null
+      },
+      "a-button-that-tells-your-boss-youre-unhappy-why-mental-health-wea": {
+        "title": "A button that tells your boss you’re unhappy: why mental health wearables could be bad news at work",
+        "year": 2021,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/a-button-that-tells-your-boss-youre-unhappy-why-mental-health-wea/",
+        "grade": null
+      },
+      "canvas-to-change-a-pilot-study-exploring-experiences-of-a-creativ": {
+        "title": "Canvas to Change: a pilot study exploring experiences of a creative arts programme supporting youth mental Health",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/canvas-to-change-a-pilot-study-exploring-experiences-of-a-creativ/",
+        "grade": null
+      },
+      "a-cross-sectional-study-of-postgraduate-students-mental-well-bein": {
+        "title": "A Cross-Sectional Study of Postgraduate Students' Mental Well-Being: Exploring the Relationship Between Mental Well-Being, Perceived Stress, Academic Self-Efficacy, and Self-Efficacy for Self-Regulated Learning",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/a-cross-sectional-study-of-postgraduate-students-mental-well-bein/",
+        "grade": null
+      },
+      "evaluating-national-training-provision-in-psychological-therapies": {
+        "title": "Evaluating national training provision in psychological therapies for severe mental health problems: understanding impact and attrition",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/evaluating-national-training-provision-in-psychological-therapies/",
+        "grade": null
+      },
+      "west-midlands-sexual-assault-and-abuse-mental-health-needs-assess": {
+        "title": "West Midlands Sexual Assault and Abuse Mental Health Needs Assessment: Executive Summary",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/west-midlands-sexual-assault-and-abuse-mental-health-needs-assess/",
+        "grade": null
+      },
+      "psychosis-and-bipolar-disorder-a-multisite-evaluation-of-the-unit": {
+        "title": "Psychosis and Bipolar Disorder:: A Multisite Evaluation of the United Kingdom’s (UK’s) Section 136 of the Mental Health Act (1983) Detentions over a 4 Year Period",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/psychosis-and-bipolar-disorder-a-multisite-evaluation-of-the-unit/",
+        "grade": null
+      },
+      "a-novel-digital-intervention-to-support-mental-and-sexual-wellbei": {
+        "title": "A novel digital intervention to support mental and sexual wellbeing after stroke and brain injury: a feasibility randomised controlled trial",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/a-novel-digital-intervention-to-support-mental-and-sexual-wellbei/",
+        "grade": null
+      },
+      "self-directed-versus-peer-supported-digital-self-management-progr": {
+        "title": "Self-directed versus peer-supported digital self-management programmes for mental and sexual wellbeing after acquired brain injury (HOPE4ABI): protocol for a feasibility randomised controlled trial",
+        "year": 2023,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/self-directed-versus-peer-supported-digital-self-management-progr/",
+        "grade": null
+      },
+      "could-extended-reality-haptics-be-used-in-health-care-education-a": {
+        "title": "Could extended reality haptics be used in health-care education? A survey of health-care students, educators and clinicians",
+        "year": 2024,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/could-extended-reality-haptics-be-used-in-health-care-education-a/",
+        "grade": null
+      },
+      "canvas-to-change-empowering-young-people-into-adulthood-a-mixed-m": {
+        "title": "Canvas to Change: Empowering young people into adulthood – A mixed-methods evaluation.",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/canvas-to-change-empowering-young-people-into-adulthood-a-mixed-m/",
+        "grade": null
+      },
+      "feasibility-and-preliminary-findings-of-the-digital-self-manageme": {
+        "title": "Feasibility and preliminary findings of the digital self-management program for people with schizophrenia in Indonesia",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/feasibility-and-preliminary-findings-of-the-digital-self-manageme/",
+        "grade": null
+      }
+    },
+    "community health intervention": {
+      "approaches-for-community-intervention-and-research-priority-setti": {
+        "title": "Approaches for community intervention and research priority setting to reduce health inequalities: a scoping review",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/approaches-for-community-intervention-and-research-priority-setti/",
+        "grade": null
+      },
+      "the-effectiveness-of-community-sports-interventions-on-childrens-": {
+        "title": "The effectiveness of community sports interventions on children’s wellbeing: a systematic review and meta-analysis",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/the-effectiveness-of-community-sports-interventions-on-childrens-/",
+        "grade": null
+      },
+      "management-led-interventions-for-workplace-stress-and-mental-heal": {
+        "title": "Management-led interventions for workplace stress and mental health of academic staff in higher education: A systematic review",
+        "year": 2021,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/management-led-interventions-for-workplace-stress-and-mental-heal/",
+        "grade": null
+      },
+      "changes-in-binge-eating-symptoms-following-an-online-community-ba": {
+        "title": "Changes in binge eating symptoms following an online community-based ultra-processed food addiction intervention: Liberate",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/changes-in-binge-eating-symptoms-following-an-online-community-ba/",
+        "grade": null
+      },
+      "behavioural-determinants-of-dietary-selfmanagement-in-chronic-kid": {
+        "title": "Behavioural Determinants of Dietary Self‐Management in Chronic Kidney Disease: A Theory‐Informed Analysis to Inform Dietetic Interventions",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/behavioural-determinants-of-dietary-selfmanagement-in-chronic-kid/",
+        "grade": null
+      },
+      "effects-of-a-peer-support-lifestyle-intervention-on-diabetes-inci": {
+        "title": "Effects of a peer-support lifestyle intervention on diabetes incidence in India (K-DPP): 9-year follow-up of a cluster-randomised, controlled trial",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/effects-of-a-peer-support-lifestyle-intervention-on-diabetes-inci/",
+        "grade": null
+      },
+      "a-digital-yoga-based-pause-grow-reflect-intervention-for-postgrad": {
+        "title": "A digital yoga-based 'Pause Grow Reflect' intervention for postgraduate researchers: a feasibility randomised controlled trial and embedded qualitative acceptability study",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/a-digital-yoga-based-pause-grow-reflect-intervention-for-postgrad/",
+        "grade": null
+      },
+      "understanding-the-implementation-of-kidney-supportive-care-interv": {
+        "title": "Understanding the implementation of kidney supportive care interventions to improve palliative care outcomes for adults receiving haemodialysis: protocol for a rapid realist review",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/understanding-the-implementation-of-kidney-supportive-care-interv/",
+        "grade": null
+      },
+      "canvas-to-change-a-pilot-study-exploring-experiences-of-a-creativ": {
+        "title": "Canvas to Change: a pilot study exploring experiences of a creative arts programme supporting youth mental Health",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/canvas-to-change-a-pilot-study-exploring-experiences-of-a-creativ/",
+        "grade": null
+      },
+      "a-verbal-and-visual-account-of-the-perceived-influences-on-health": {
+        "title": "A verbal and visual account of the perceived influences on health-promoting behaviors among women at midlife navigating perimenopause",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/a-verbal-and-visual-account-of-the-perceived-influences-on-health/",
+        "grade": null
+      },
+      "30-day-readmission-risk-after-hip-fracture-a-qualitative-study-in": {
+        "title": "30-day readmission risk after hip fracture: a qualitative study in the Midlands, United Kingdom",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/30-day-readmission-risk-after-hip-fracture-a-qualitative-study-in/",
+        "grade": null
+      },
+      "real-world-evaluation-of-at-home-cranial-electrotherapy-stimulati": {
+        "title": "Real-world evaluation of at-home cranial electrotherapy stimulation (CES) for the management of sleep, anxiety, depression, stress, quality of life, and self-efficacy",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/real-world-evaluation-of-at-home-cranial-electrotherapy-stimulati/",
+        "grade": null
+      }
+    },
+    "\"physical activity\"": {
+      "associations-of-parental-physical-activity-and-physical-fitness-w": {
+        "title": "Associations of Parental Physical Activity and Physical Fitness With Motor Competence, Physical Fitness, Anthropometry, and 24-Hour Movement Behaviors in Preschool Children: A Cross-Sectional Study",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/associations-of-parental-physical-activity-and-physical-fitness-w/",
+        "grade": null
+      },
+      "physical-activity-and-exercise-for-the-management-of-polycystic-o": {
+        "title": "Physical activity and exercise for the management of polycystic ovary syndrome (PCOS)",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/physical-activity-and-exercise-for-the-management-of-polycystic-o/",
+        "grade": null
+      },
+      "why-they-do-not-move-an-explainable-machine-learning-analysis-of-": {
+        "title": "Why they do not move: An explainable machine learning analysis of physical activity barriers in obese adolescents and tool translation",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/why-they-do-not-move-an-explainable-machine-learning-analysis-of-/",
+        "grade": null
+      },
+      "examining-the-use-of-glucose-and-physical-activity-self-monitorin": {
+        "title": "Examining the Use of Glucose and Physical Activity Self-Monitoring Technologies in Individuals at Moderate to High Risk of Developing Type 2 Diabetes: Randomized trial",
+        "year": 2019,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/examining-the-use-of-glucose-and-physical-activity-self-monitorin/",
+        "grade": null
+      },
+      "physical-activity-trust-and-research-participation-among-men-from": {
+        "title": "Physical Activity, Trust, and Research Participation Among Men From Minority Ethnic Backgrounds Living With Prostate Cancer: A Qualitative Study",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/physical-activity-trust-and-research-participation-among-men-from/",
+        "grade": null
+      },
+      "what-are-the-barriers-and-underutilised-facilitators-for-physical": {
+        "title": "What are the barriers and underutilised facilitators for physical activity for children living with cerebral palsy? Could Living-Labs help provide an answer?",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/what-are-the-barriers-and-underutilised-facilitators-for-physical/",
+        "grade": null
+      },
+      "physical-activity-sedentary-behaviour-and-screen-time-amongst-cul": {
+        "title": "Physical Activity, Sedentary Behaviour, and Screen Time Amongst Culturally and Linguistically Diverse Australian Children and Adolescents: A Scoping Review of Quantitative and Qualitative Studies",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/physical-activity-sedentary-behaviour-and-screen-time-amongst-cul/",
+        "grade": null
+      },
+      "exploring-the-perspectives-and-experiences-of-men-living-with-pro": {
+        "title": "Exploring the perspectives and experiences of men living with prostate cancer from minority ethnic backgrounds in undertaking physical activity: A qualitative analysis",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/exploring-the-perspectives-and-experiences-of-men-living-with-pro/",
+        "grade": null
+      },
+      "scaling-success-parental-perceptions-of-the-benefits-of-a-20-week": {
+        "title": "Scaling Success: Parental Perceptions of the Benefits of a 20-week Football Living-Lab Approach for Children Living with Cerebral Palsy",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/scaling-success-parental-perceptions-of-the-benefits-of-a-20-week/",
+        "grade": null
+      },
+      "do-playgrounds-help-develop-childrens-fundamental-movement-skills": {
+        "title": "Do Playgrounds Help Develop Children’s Fundamental Movement Skills? Using Direct Video Observations to Investigate",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/do-playgrounds-help-develop-childrens-fundamental-movement-skills/",
+        "grade": null
+      },
+      "self-perceptions-of-aging-predict-recovery-after-a-fall-prospecti": {
+        "title": "Self-Perceptions of Aging Predict Recovery After a Fall: Prospective Analysis From the English Longitudinal Study of Aging",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/self-perceptions-of-aging-predict-recovery-after-a-fall-prospecti/",
+        "grade": null
+      }
+    },
+    "nursing education": {
+      "teaching-and-interconnecting-research-and-evidence-based-practice": {
+        "title": "Teaching and interconnecting research and evidence-based practice in midwifery and nursing education: A mixed methods systematic review",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/teaching-and-interconnecting-research-and-evidence-based-practice/",
+        "grade": null
+      },
+      "strategies-for-implementing-research-inspired-teaching-in-higher-": {
+        "title": "Strategies for Implementing Research Inspired Teaching in Higher Education for Midwifery and Nursing: A Qualitative Study Introducing the 4M Model",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/strategies-for-implementing-research-inspired-teaching-in-higher-/",
+        "grade": null
+      },
+      "led-nursing-placements-in-england-evaluating-impact-and-implement": {
+        "title": "Led Nursing Placements in England: Evaluating Impact and Implementation Opportunities",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/led-nursing-placements-in-england-evaluating-impact-and-implement/",
+        "grade": null
+      },
+      "evaluating-the-implementation-and-impact-of-new-models-of-nursing": {
+        "title": "Evaluating the implementation and impact of new models of nursing course deliveries: an exploratory case study",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/evaluating-the-implementation-and-impact-of-new-models-of-nursing/",
+        "grade": null
+      },
+      "could-extended-reality-haptics-be-used-in-health-care-education-a": {
+        "title": "Could extended reality haptics be used in health-care education? A survey of health-care students, educators and clinicians",
+        "year": 2024,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/could-extended-reality-haptics-be-used-in-health-care-education-a/",
+        "grade": null
+      },
+      "understanding-the-relationship-between-the-sustainability-of-the-": {
+        "title": "Understanding the relationship between the sustainability of the Professional Nurse Advocate Role, Organisational Culture and Quality Improvement Strategies in Healthcare: An Integrative Review.",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/understanding-the-relationship-between-the-sustainability-of-the-/",
+        "grade": null
+      },
+      "understanding-the-relationship-between-the-sustainability-of-the--2": {
+        "title": "Understanding the relationship between the sustainability of the Professional Nurse Advocate Role, Organisational Culture and Quality Improvement Strategies in Healthcare: An Integrative Review",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/understanding-the-relationship-between-the-sustainability-of-the--2/",
+        "grade": null
+      },
+      "evaluation-of-the-professional-nurse-advocates-role-in-quality-im": {
+        "title": "Evaluation of the Professional Nurse Advocate’s Role in Quality Improvement to Understand the Impact on Patient Outcomes and Experience: Mixed Methods",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/evaluation-of-the-professional-nurse-advocates-role-in-quality-im/",
+        "grade": null
+      },
+      "virtual-simulated-placements-in-healthcare-education-scoping-revi": {
+        "title": "Virtual Simulated Placements in Healthcare Education: Scoping Review",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/virtual-simulated-placements-in-healthcare-education-scoping-revi/",
+        "grade": null
+      },
+      "a-higher-education-institutions-response-to-the-nmc-standards-for": {
+        "title": "A higher education institution's response to the NMC Standards for Student Supervision and Assessment",
+        "year": 2024,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/a-higher-education-institutions-response-to-the-nmc-standards-for/",
+        "grade": null
+      },
+      "defining-research-inspired-teaching-and-introducing-a-research-in": {
+        "title": "Defining 'Research Inspired Teaching' and Introducing a Research Inspired Online/Offline Teaching (RIOT) Framework for Fostering it Using a Co-Creation Approach",
+        "year": 2022,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/defining-research-inspired-teaching-and-introducing-a-research-in/",
+        "grade": null
+      },
+      "fostering-a-co-creation-process-for-the-development-of-an-extende": {
+        "title": "Fostering a Co-creation Process for the Development of an Extended Reality Healthcare Education Resource",
+        "year": 2024,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/fostering-a-co-creation-process-for-the-development-of-an-extende/",
+        "grade": null
+      }
+    },
+    "patient safety": {
+      "key-principles-for-rehabilitation-of-critically-ill-patients-with": {
+        "title": "Key principles for rehabilitation of critically ill patients with obesity",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/key-principles-for-rehabilitation-of-critically-ill-patients-with/",
+        "grade": null
+      },
+      "what-happens-after-violence-and-abuse-from-patients": {
+        "title": "What happens after violence and abuse from patients?",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/what-happens-after-violence-and-abuse-from-patients/",
+        "grade": null
+      },
+      "defining-a-diaphragm-focused-and-patient-acceptable-inspiratory-m": {
+        "title": "Defining a diaphragm-focused and patient-acceptable inspiratory muscle training (IMT) load in difficult to wean, mechanically ventilated patients: a protocol for a prospective, mixed methods study",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/defining-a-diaphragm-focused-and-patient-acceptable-inspiratory-m/",
+        "grade": null
+      },
+      "evaluation-of-the-professional-nurse-advocates-role-in-quality-im": {
+        "title": "Evaluation of the Professional Nurse Advocate’s Role in Quality Improvement to Understand the Impact on Patient Outcomes and Experience: Mixed Methods",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/evaluation-of-the-professional-nurse-advocates-role-in-quality-im/",
+        "grade": null
+      },
+      "exploring-staff-experiences-and-perceptions-of-patient-perpetrate-2": {
+        "title": "Exploring staff experiences and perceptions of patient-perpetrated violence in hospital settings: A qualitative study",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/exploring-staff-experiences-and-perceptions-of-patient-perpetrate-2/",
+        "grade": null
+      },
+      "human-centred-artificial-intelligence-pilot-design-of-a-virtual-p": {
+        "title": "Human-centred Artificial Intelligence: Pilot design of a Virtual Patient",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/human-centred-artificial-intelligence-pilot-design-of-a-virtual-p/",
+        "grade": null
+      },
+      "selecting-post-caesarian-patients-for-criteria-led-discharge-an-o": {
+        "title": "Selecting Post Caesarian Patients for Criteria Led Discharge: An Overview of a Proposed PhD Study",
+        "year": 2024,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/selecting-post-caesarian-patients-for-criteria-led-discharge-an-o/",
+        "grade": null
+      },
+      "development-of-a-survey-tool-to-demonstrate-opportunities-and-cha": {
+        "title": "Development of a Survey Tool to Demonstrate Opportunities and Characteristics of patients suitable for criteria led discharge from hospital: a multi-centre study with participatory co-design",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/development-of-a-survey-tool-to-demonstrate-opportunities-and-cha/",
+        "grade": null
+      },
+      "occupational-therapists-experiences-of-community-seating-provisio": {
+        "title": "Occupational therapists' experiences of community seating provision for patients following a stroke",
+        "year": 2018,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/occupational-therapists-experiences-of-community-seating-provisio/",
+        "grade": null
+      },
+      "tracking-recovery-an-up-to-date-overview-of-wearable-sensors-in-h": {
+        "title": "Tracking Recovery: An Up-to-Date Overview of Wearable Sensors in Healthcare Monitoring for Post-Stroke Patients: A Review",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/tracking-recovery-an-up-to-date-overview-of-wearable-sensors-in-h/",
+        "grade": null
+      },
+      "psychosis-and-bipolar-disorder-a-multisite-evaluation-of-the-unit": {
+        "title": "Psychosis and Bipolar Disorder:: A Multisite Evaluation of the United Kingdom’s (UK’s) Section 136 of the Mental Health Act (1983) Detentions over a 4 Year Period",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/psychosis-and-bipolar-disorder-a-multisite-evaluation-of-the-unit/",
+        "grade": null
+      },
+      "international-expert-consensus-on-surgery-for-type-2-diabetes-mel": {
+        "title": "International expert consensus on surgery for type 2 diabetes mellitus",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/international-expert-consensus-on-surgery-for-type-2-diabetes-mel/",
+        "grade": null
+      },
+      "dietetic-management-of-hyperkalemia-in-chronic-kidney-disease-an-": {
+        "title": "Dietetic Management of Hyperkalemia in Chronic Kidney Disease: An International Mixed-Methods Study with Practice-Informed Recommendations",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/dietetic-management-of-hyperkalemia-in-chronic-kidney-disease-an-/",
+        "grade": null
+      },
+      "exploring-post-event-strategies-for-workplace-violence-affecting-": {
+        "title": "Exploring post-event strategies for workplace violence affecting hospital staff: A scoping review",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/exploring-post-event-strategies-for-workplace-violence-affecting-/",
+        "grade": null
+      },
+      "physical-activity-trust-and-research-participation-among-men-from": {
+        "title": "Physical Activity, Trust, and Research Participation Among Men From Minority Ethnic Backgrounds Living With Prostate Cancer: A Qualitative Study",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/physical-activity-trust-and-research-participation-among-men-from/",
+        "grade": null
+      },
+      "contactless-breathing-waveform-detection-through-rf-sensing-radar": {
+        "title": "Contactless Breathing Waveform Detection Through RF Sensing: Radar vs. Wi-Fi Techniques",
+        "year": 2023,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/contactless-breathing-waveform-detection-through-rf-sensing-radar/",
+        "grade": null
+      },
+      "physical-activity-sedentary-behaviour-and-screen-time-amongst-cul": {
+        "title": "Physical Activity, Sedentary Behaviour, and Screen Time Amongst Culturally and Linguistically Diverse Australian Children and Adolescents: A Scoping Review of Quantitative and Qualitative Studies",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/physical-activity-sedentary-behaviour-and-screen-time-amongst-cul/",
+        "grade": null
+      },
+      "the-current-uses-of-haptic-enabled-extended-reality-technologies-": {
+        "title": "The Current Uses of Haptic-Enabled Extended Reality Technologies for Developing Professional Touch Within Healthcare Education: A Scoping Review",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/the-current-uses-of-haptic-enabled-extended-reality-technologies-/",
+        "grade": null
+      },
+      "exploring-the-perspectives-and-experiences-of-men-living-with-pro": {
+        "title": "Exploring the perspectives and experiences of men living with prostate cancer from minority ethnic backgrounds in undertaking physical activity: A qualitative analysis",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/exploring-the-perspectives-and-experiences-of-men-living-with-pro/",
+        "grade": null
+      },
+      "behavioural-determinants-of-dietary-selfmanagement-in-chronic-kid": {
+        "title": "Behavioural Determinants of Dietary Self‐Management in Chronic Kidney Disease: A Theory‐Informed Analysis to Inform Dietetic Interventions",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/behavioural-determinants-of-dietary-selfmanagement-in-chronic-kid/",
+        "grade": null
+      }
+    },
+    "midwifery leadership": {
+      "characteristics-of-strong-midwifery-leaders-and-enablers-of-stron": {
+        "title": "Characteristics of strong midwifery leaders and enablers of strong midwifery leadership: An international appreciative inquiry",
+        "year": 2024,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/characteristics-of-strong-midwifery-leaders-and-enablers-of-stron/",
+        "grade": null
+      },
+      "teaching-and-interconnecting-research-and-evidence-based-practice": {
+        "title": "Teaching and interconnecting research and evidence-based practice in midwifery and nursing education: A mixed methods systematic review",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/teaching-and-interconnecting-research-and-evidence-based-practice/",
+        "grade": null
+      },
+      "gender-inclusive-language-in-midwifery-and-perinatal-services-a-g": {
+        "title": "Gender-inclusive language in midwifery and perinatal services: A guide and argument for justice",
+        "year": 2024,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/gender-inclusive-language-in-midwifery-and-perinatal-services-a-g/",
+        "grade": null
+      },
+      "strategies-for-implementing-research-inspired-teaching-in-higher-": {
+        "title": "Strategies for Implementing Research Inspired Teaching in Higher Education for Midwifery and Nursing: A Qualitative Study Introducing the 4M Model",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/strategies-for-implementing-research-inspired-teaching-in-higher-/",
+        "grade": null
+      },
+      "exploring-midwives-and-nurse-midwives-professional-identity-and-h": {
+        "title": "Exploring Midwives' and Nurse-Midwives' Professional Identity and How Midwifery May Be Best Represented in the Public Realm: A Global Convergent Parallel Mixed-Methods Study",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/exploring-midwives-and-nurse-midwives-professional-identity-and-h/",
+        "grade": null
+      },
+      "embedding-equity-diversity-and-inclusion-edi-in-psychological-the": {
+        "title": "Embedding Equity, Diversity and Inclusion (EDI) in Psychological Therapies Training Programmes",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/embedding-equity-diversity-and-inclusion-edi-in-psychological-the/",
+        "grade": null
+      },
+      "evaluating-national-training-provision-in-psychological-therapies": {
+        "title": "Evaluating national training provision in psychological therapies for severe mental health problems: understanding impact and attrition",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/evaluating-national-training-provision-in-psychological-therapies/",
+        "grade": null
+      },
+      "defining-research-inspired-teaching-and-introducing-a-research-in": {
+        "title": "Defining 'Research Inspired Teaching' and Introducing a Research Inspired Online/Offline Teaching (RIOT) Framework for Fostering it Using a Co-Creation Approach",
+        "year": 2022,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/defining-research-inspired-teaching-and-introducing-a-research-in/",
+        "grade": null
+      },
+      "understanding-the-relationship-between-the-sustainability-of-the-": {
+        "title": "Understanding the relationship between the sustainability of the Professional Nurse Advocate Role, Organisational Culture and Quality Improvement Strategies in Healthcare: An Integrative Review.",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/understanding-the-relationship-between-the-sustainability-of-the-/",
+        "grade": null
+      },
+      "understanding-the-relationship-between-the-sustainability-of-the--2": {
+        "title": "Understanding the relationship between the sustainability of the Professional Nurse Advocate Role, Organisational Culture and Quality Improvement Strategies in Healthcare: An Integrative Review",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/understanding-the-relationship-between-the-sustainability-of-the--2/",
+        "grade": null
+      },
+      "paying-special-consideration-to-the-digital-sharing-of-informatio": {
+        "title": "Paying SPECIAL consideration to the digital sharing of information during the COVID-19 pandemic and beyond",
+        "year": 2020,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/paying-special-consideration-to-the-digital-sharing-of-informatio/",
+        "grade": null
+      }
+    },
+    "qualitative study": {
+      "exploring-staff-experiences-and-perceptions-of-patient-perpetrate-2": {
+        "title": "Exploring staff experiences and perceptions of patient-perpetrated violence in hospital settings: A qualitative study",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/exploring-staff-experiences-and-perceptions-of-patient-perpetrate-2/",
+        "grade": null
+      },
+      "qualitative-analysis-framework-and-interpretation-of-large-qualit": {
+        "title": "Qualitative Analysis, Framework and Interpretation of Large Qualitative Datasets (QUALI-FIND): A New and Novel Learning Opportunity",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/qualitative-analysis-framework-and-interpretation-of-large-qualit/",
+        "grade": null
+      },
+      "quali-find-qualitative-analysis-framework-and-interpretation-of-d": {
+        "title": "QUALI-FIND: QUALItative Analysis, Framework and INterpretation of Datasets",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/quali-find-qualitative-analysis-framework-and-interpretation-of-d/",
+        "grade": null
+      },
+      "stakeholder-experiences-of-rehabilitation-for-adults-with-complex": {
+        "title": "Stakeholder experiences of rehabilitation for adults with complex fractures following traumatic injury: a qualitative interview study",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/stakeholder-experiences-of-rehabilitation-for-adults-with-complex/",
+        "grade": null
+      },
+      "strategies-for-implementing-research-inspired-teaching-in-higher-": {
+        "title": "Strategies for Implementing Research Inspired Teaching in Higher Education for Midwifery and Nursing: A Qualitative Study Introducing the 4M Model",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/strategies-for-implementing-research-inspired-teaching-in-higher-/",
+        "grade": null
+      },
+      "the-influence-of-religiosity-on-food-choice-among-british-muslims": {
+        "title": "The influence of religiosity on food choice among British Muslims: A qualitative study",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/the-influence-of-religiosity-on-food-choice-among-british-muslims/",
+        "grade": null
+      },
+      "30-day-readmission-risk-after-hip-fracture-a-qualitative-study-in": {
+        "title": "30-day readmission risk after hip fracture: a qualitative study in the Midlands, United Kingdom",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/30-day-readmission-risk-after-hip-fracture-a-qualitative-study-in/",
+        "grade": null
+      },
+      "collectively-committing-to-what-is-interesting-in-qualitative-res": {
+        "title": "Collectively Committing to ‘What Is Interesting’ in Qualitative Research: A methodological application of interactional sociolinguistics",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/collectively-committing-to-what-is-interesting-in-qualitative-res/",
+        "grade": null
+      },
+      "physical-activity-trust-and-research-participation-among-men-from": {
+        "title": "Physical Activity, Trust, and Research Participation Among Men From Minority Ethnic Backgrounds Living With Prostate Cancer: A Qualitative Study",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/physical-activity-trust-and-research-participation-among-men-from/",
+        "grade": null
+      },
+      "a-digital-yoga-based-pause-grow-reflect-intervention-for-postgrad": {
+        "title": "A digital yoga-based 'Pause Grow Reflect' intervention for postgraduate researchers: a feasibility randomised controlled trial and embedded qualitative acceptability study",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/a-digital-yoga-based-pause-grow-reflect-intervention-for-postgrad/",
+        "grade": null
+      },
+      "physical-activity-sedentary-behaviour-and-screen-time-amongst-cul": {
+        "title": "Physical Activity, Sedentary Behaviour, and Screen Time Amongst Culturally and Linguistically Diverse Australian Children and Adolescents: A Scoping Review of Quantitative and Qualitative Studies",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/physical-activity-sedentary-behaviour-and-screen-time-amongst-cul/",
+        "grade": null
+      },
+      "socio-cultural-factors-contributing-to-eating-disorder-developmen": {
+        "title": "Socio-cultural factors contributing to eating disorder development amongst women of South Asian ethnicity: a meta-synthesis",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/socio-cultural-factors-contributing-to-eating-disorder-developmen/",
+        "grade": null
+      }
+    },
+    "\"mental health\" young people": {
+      "canvas-to-change-empowering-young-people-into-adulthood-a-mixed-m": {
+        "title": "Canvas to Change: Empowering young people into adulthood – A mixed-methods evaluation.",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/canvas-to-change-empowering-young-people-into-adulthood-a-mixed-m/",
+        "grade": null
+      },
+      "canvas-to-change-a-pilot-study-exploring-experiences-of-a-creativ": {
+        "title": "Canvas to Change: a pilot study exploring experiences of a creative arts programme supporting youth mental Health",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/canvas-to-change-a-pilot-study-exploring-experiences-of-a-creativ/",
+        "grade": null
+      },
+      "psychosis-and-bipolar-disorder-a-multisite-evaluation-of-the-unit": {
+        "title": "Psychosis and Bipolar Disorder:: A Multisite Evaluation of the United Kingdom’s (UK’s) Section 136 of the Mental Health Act (1983) Detentions over a 4 Year Period",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/psychosis-and-bipolar-disorder-a-multisite-evaluation-of-the-unit/",
+        "grade": null
+      },
+      "feasibility-and-preliminary-findings-of-the-digital-self-manageme": {
+        "title": "Feasibility and preliminary findings of the digital self-management program for people with schizophrenia in Indonesia",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/feasibility-and-preliminary-findings-of-the-digital-self-manageme/",
+        "grade": null
+      },
+      "self-directed-versus-peer-supported-digital-self-management-progr": {
+        "title": "Self-directed versus peer-supported digital self-management programmes for mental and sexual wellbeing after acquired brain injury (HOPE4ABI): protocol for a feasibility randomised controlled trial",
+        "year": 2023,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/self-directed-versus-peer-supported-digital-self-management-progr/",
+        "grade": null
+      },
+      "exercise-rehabilitation-for-people-with-postural-tachycardia-synd": {
+        "title": "Exercise rehabilitation for people with postural tachycardia syndrome at two secondary care centres in the UK: the PULSE feasibility randomised controlled trial",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/exercise-rehabilitation-for-people-with-postural-tachycardia-synd/",
+        "grade": null
+      },
+      "management-of-childbearing-with-hypermobile-ehlers-danlos-syndrom": {
+        "title": "Management of childbearing with hypermobile Ehlers-Danlos syndrome and hypermobility spectrum disorders: A scoping review and expert co-creation of evidence-based clinical guidelines",
+        "year": 2024,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/management-of-childbearing-with-hypermobile-ehlers-danlos-syndrom/",
+        "grade": null
+      }
+    },
+    "health inequalities": {
+      "approaches-for-community-intervention-and-research-priority-setti": {
+        "title": "Approaches for community intervention and research priority setting to reduce health inequalities: a scoping review",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/approaches-for-community-intervention-and-research-priority-setti/",
+        "grade": null
+      },
+      "could-extended-reality-haptics-be-used-in-health-care-education-a": {
+        "title": "Could extended reality haptics be used in health-care education? A survey of health-care students, educators and clinicians",
+        "year": 2024,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/could-extended-reality-haptics-be-used-in-health-care-education-a/",
+        "grade": null
+      },
+      "understanding-the-experiences-of-people-who-have-postural-orthost": {
+        "title": "Understanding the experiences of people who have Postural Orthostatic Tachycardia Syndrome (POTS) and the health professionals who care for them: A grounded theory study",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/understanding-the-experiences-of-people-who-have-postural-orthost/",
+        "grade": null
+      },
+      "a-novel-framework-to-assess-clinical-information-in-digital-healt": {
+        "title": "A Novel Framework to Assess Clinical Information in Digital Health Technologies: Cross-Sectional Survey Study",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/a-novel-framework-to-assess-clinical-information-in-digital-healt/",
+        "grade": null
+      },
+      "a-button-that-tells-your-boss-youre-unhappy-why-mental-health-wea": {
+        "title": "A button that tells your boss you’re unhappy: why mental health wearables could be bad news at work",
+        "year": 2021,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/a-button-that-tells-your-boss-youre-unhappy-why-mental-health-wea/",
+        "grade": null
+      },
+      "unleashing-the-health-policy-a-computation-approach-step-by-step": {
+        "title": "Unleashing the Health Policy, A Computation Approach Step by Step",
+        "year": 2021,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/unleashing-the-health-policy-a-computation-approach-step-by-step/",
+        "grade": null
+      },
+      "management-led-interventions-for-workplace-stress-and-mental-heal": {
+        "title": "Management-led interventions for workplace stress and mental health of academic staff in higher education: A systematic review",
+        "year": 2021,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/management-led-interventions-for-workplace-stress-and-mental-heal/",
+        "grade": null
+      },
+      "health-outcomes-in-migrant-survivors-of-sexual-violence-and-abuse": {
+        "title": "Health Outcomes in Migrant Survivors of Sexual Violence and Abuse",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/health-outcomes-in-migrant-survivors-of-sexual-violence-and-abuse/",
+        "grade": null
+      },
+      "early-assessment-of-research-culture-capacity-and-collaboration-i": {
+        "title": "Early Assessment of Research Culture, Capacity, and Collaboration in the Coventry Health Determinants Research Collaboration",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/early-assessment-of-research-culture-capacity-and-collaboration-i/",
+        "grade": null
+      },
+      "canvas-to-change-a-pilot-study-exploring-experiences-of-a-creativ": {
+        "title": "Canvas to Change: a pilot study exploring experiences of a creative arts programme supporting youth mental Health",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/canvas-to-change-a-pilot-study-exploring-experiences-of-a-creativ/",
+        "grade": null
+      },
+      "transition-time-between-long-term-conditions-among-childbearing-w": {
+        "title": "Transition time between long-term conditions among childbearing women in England: a nationwide observational analysis",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/transition-time-between-long-term-conditions-among-childbearing-w/",
+        "grade": null
+      },
+      "romanias-2025-guide-for-health-workforce-attraction-and-retention": {
+        "title": "Romania’s 2025 guide for health workforce attraction and retention: Bridging global strategies and local realities",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/romanias-2025-guide-for-health-workforce-attraction-and-retention/",
+        "grade": null
+      },
+      "the-potential-of-superoxide-dismutase-rich-tetraselmis-chuii-as-a": {
+        "title": "The Potential of Superoxide Dismutase-Rich Tetraselmis chuii as a Promoter of Cellular Health",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/the-potential-of-superoxide-dismutase-rich-tetraselmis-chuii-as-a/",
+        "grade": null
+      }
+    },
+    "workplace stress": {
+      "management-led-interventions-for-workplace-stress-and-mental-heal": {
+        "title": "Management-led interventions for workplace stress and mental health of academic staff in higher education: A systematic review",
+        "year": 2021,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/management-led-interventions-for-workplace-stress-and-mental-heal/",
+        "grade": null
+      },
+      "exploring-post-event-strategies-for-workplace-violence-affecting-": {
+        "title": "Exploring post-event strategies for workplace violence affecting hospital staff: A scoping review",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/exploring-post-event-strategies-for-workplace-violence-affecting-/",
+        "grade": null
+      },
+      "a-cross-sectional-study-of-postgraduate-students-mental-well-bein": {
+        "title": "A Cross-Sectional Study of Postgraduate Students' Mental Well-Being: Exploring the Relationship Between Mental Well-Being, Perceived Stress, Academic Self-Efficacy, and Self-Efficacy for Self-Regulated Learning",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/a-cross-sectional-study-of-postgraduate-students-mental-well-bein/",
+        "grade": null
+      },
+      "real-world-evaluation-of-at-home-cranial-electrotherapy-stimulati": {
+        "title": "Real-world evaluation of at-home cranial electrotherapy stimulation (CES) for the management of sleep, anxiety, depression, stress, quality of life, and self-efficacy",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/real-world-evaluation-of-at-home-cranial-electrotherapy-stimulati/",
+        "grade": null
+      },
+      "evaluating-the-implementation-and-impact-of-new-models-of-nursing": {
+        "title": "Evaluating the implementation and impact of new models of nursing course deliveries: an exploratory case study",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/evaluating-the-implementation-and-impact-of-new-models-of-nursing/",
+        "grade": null
+      },
+      "mood-monitoring-over-one-year-for-people-with-chronic-obstructive": {
+        "title": "Mood monitoring over one year for people with chronic obstructive pulmonary disease using an mHealth system: a retrospective analysis",
+        "year": 2019,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/mood-monitoring-over-one-year-for-people-with-chronic-obstructive/",
+        "grade": null
+      },
+      "policy-council-proceedings-sugar-sweetened-beverages-in-the-unite": {
+        "title": "Policy Council Proceedings Sugar-Sweetened Beverages In The United Arab Emirates-A Call For Public Health Action",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/policy-council-proceedings-sugar-sweetened-beverages-in-the-unite/",
+        "grade": null
+      },
+      "evaluating-national-training-provision-in-psychological-therapies": {
+        "title": "Evaluating national training provision in psychological therapies for severe mental health problems: understanding impact and attrition",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/evaluating-national-training-provision-in-psychological-therapies/",
+        "grade": null
+      },
+      "physical-activity-sedentary-behaviour-and-screen-time-amongst-cul": {
+        "title": "Physical Activity, Sedentary Behaviour, and Screen Time Amongst Culturally and Linguistically Diverse Australian Children and Adolescents: A Scoping Review of Quantitative and Qualitative Studies",
+        "year": 2025,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/physical-activity-sedentary-behaviour-and-screen-time-amongst-cul/",
+        "grade": null
+      },
+      "a-digital-yoga-based-pause-grow-reflect-intervention-for-postgrad": {
+        "title": "A digital yoga-based 'Pause Grow Reflect' intervention for postgraduate researchers: a feasibility randomised controlled trial and embedded qualitative acceptability study",
+        "year": 2026,
+        "url": "https://pureportal.coventry.ac.uk/en/publications/a-digital-yoga-based-pause-grow-reflect-intervention-for-postgrad/",
+        "grade": null
+      }
+    }
+  }
+}

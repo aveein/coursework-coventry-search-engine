@@ -1,0 +1,27 @@
+{
+  "corpus": {
+    "documents": 180,
+    "labels": {
+      "economics": 60,
+      "entertainment": 60,
+      "politics": 60
+    },
+    "mean_words": 380.5,
+    "min_words": 43,
+    "max_words": 4819,
+    "sources": [
+      "Wikinews"
+    ],
+    "licences": [
+      "CC BY 2.5"
+    ]
+  },
+  "run": {
+    "run": "collect-1786556160",
+    "event": "run_summary",
+    "wall_seconds": 273.75,
+    "not_modified": 18,
+    "fetched": 203,
+    "too_short": 1
+  }
+}

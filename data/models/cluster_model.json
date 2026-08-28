@@ -1,0 +1,75 @@
+{
+  "k": 3,
+  "random_state": 42,
+  "training_documents": 180,
+  "features": 3149,
+  "representation": {
+    "name": "tfidf",
+    "weighting": "tfidf",
+    "min_df": 2,
+    "max_df": 0.5,
+    "sublinear_tf": true,
+    "use_idf": true,
+    "lsa_components": null
+  },
+  "analyzer": {
+    "normaliser": "porter",
+    "min_token_length": 2,
+    "remove_stopwords": true,
+    "stopword_count": 198,
+    "token_pattern": "[a-z0-9]+(?:['’][a-z]+)?"
+  },
+  "cluster_names": {
+    "0": "actor / event / film",
+    "1": "new / 000 / us",
+    "2": "govern / elect / parti"
+  },
+  "cluster_terms": {
+    "0": [
+      "actor",
+      "event",
+      "film",
+      "die",
+      "award",
+      "show",
+      "work",
+      "includ",
+      "music",
+      "play"
+    ],
+    "1": [
+      "new",
+      "000",
+      "us",
+      "year",
+      "market",
+      "bank",
+      "million",
+      "unit",
+      "would",
+      "countri"
+    ],
+    "2": [
+      "govern",
+      "elect",
+      "parti",
+      "vote",
+      "state",
+      "minist",
+      "democrat",
+      "right",
+      "would",
+      "member"
+    ]
+  },
+  "inertia": 166.72294482250265,
+  "metrics": {
+    "adjusted_rand_index": 0.1851306832894841,
+    "normalised_mutual_information": 0.19059590449919706,
+    "adjusted_mutual_information": 0.1821735394149307,
+    "homogeneity": 0.19007747127683572,
+    "completeness": 0.19111717349250143,
+    "v_measure": 0.19059590449919706,
+    "silhouette_cosine": 0.006840520430036707
+  }
+}

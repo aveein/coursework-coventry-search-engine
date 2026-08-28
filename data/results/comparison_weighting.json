@@ -1,0 +1,30 @@
+{
+  "comparison": "weighting",
+  "k": 3,
+  "documents": 180,
+  "random_state": 42,
+  "rows": [
+    {
+      "arm": "TF-IDF",
+      "features": 3149,
+      "adjusted_rand_index": 0.1851306832894841,
+      "normalised_mutual_information": 0.19059590449919706,
+      "adjusted_mutual_information": 0.1821735394149307,
+      "homogeneity": 0.19007747127683572,
+      "completeness": 0.19111717349250143,
+      "v_measure": 0.19059590449919706,
+      "silhouette_cosine": 0.006840520430036707
+    },
+    {
+      "arm": "raw counts (L2)",
+      "features": 3149,
+      "adjusted_rand_index": 0.21321517068297216,
+      "normalised_mutual_information": 0.20677115812766034,
+      "adjusted_mutual_information": 0.19844281836354466,
+      "homogeneity": 0.20452490797505918,
+      "completeness": 0.20906729628923265,
+      "v_measure": 0.20677115812766034,
+      "silhouette_cosine": 0.01631026487371955
+    }
+  ]
+}
