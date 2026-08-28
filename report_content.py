@@ -452,7 +452,7 @@ REFERENCES = [
 ]
 
 APPENDIX_ITEMS = [
-    "GitHub repository: [INSERT: repository URL]",
+    "GitHub repository: https://github.com/aveein/coursework-coventry-search-engine",
     "Video demonstration: [INSERT: video URL]",
     "Source files: `crawler/robots.py`, `crawler/fetcher.py`, `indexer/preprocess.py`, "
     "`clustering/sources.py`, `clustering/model.py`, `clustering/evaluate.py`, "
