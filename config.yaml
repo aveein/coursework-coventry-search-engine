@@ -1,0 +1,197 @@
+# Central configuration. Nothing that a marker or examiner might want to vary
+# should be a literal in the source: every threshold, weight and delay lives here
+# so that the report can quote the exact configuration a result was produced under.
+
+project:
+  contact_email: "avin@allstar.com.np"
+  user_agent: "STW7071CEM-coursework/1.0 (Coventry University MSc coursework; +avin@allstar.com.np)"
+  random_state: 42          # fixed so every clustering result in the report is reproducible
+
+site:
+  base_url: "https://pureportal.coventry.ac.uk"
+  # Matching is on Pure's own slug rather than the organisation's display name:
+  # names get edited and abbreviated, slugs are what the page is served under.
+  organisation_slug: "centre-for-healthcare-and-community-transformation"
+  organisation_name: "Centre for Healthcare and Community Transformation"
+  expected_outputs: 75      # advertised on the organisation page; used as a recall check
+  expected_profiles: 117
+
+paths:
+  data: "data"
+  corpus: "data/corpus"
+  models: "data/models"
+  figures: "data/figures"
+  results: "data/results"
+  logs: "data/logs"
+
+# ---------------------------------------------------------------------------
+# Shared text pipeline (Task 1 index + Task 2 vectoriser both use this)
+# ---------------------------------------------------------------------------
+preprocess:
+  # Regex defining what counts as a token. Chosen over NLTK's word_tokenize
+  # because word_tokenize emits punctuation as tokens and needs the 'punkt'
+  # download, which would make the pipeline non-reproducible offline.
+  token_pattern: "[a-z0-9]+(?:['’][a-z]+)?"
+  normaliser: "porter"      # porter | wordnet | none
+  min_token_length: 2       # drops single characters left behind by tokenisation
+  remove_stopwords: true
+  stopwords_file: "indexer/stopwords_en.txt"
+
+# ---------------------------------------------------------------------------
+# Task 2: corpus collection
+# ---------------------------------------------------------------------------
+collection:
+  # Politeness defaults applied when a source's robots.txt specifies no
+  # Crawl-delay. Absence of a directive is not permission to go fast.
+  default_delay_seconds: 1.0
+  jitter_seconds: 0.4
+  timeout_seconds: 30
+  max_retries: 3
+  backoff_factor: 2.0
+
+  # Per category: how many documents we keep, and how many candidate articles we
+  # are willing to consider to find them (some are filtered as too short or as
+  # cross-category ambiguous).
+  max_documents_per_category: 60
+  candidate_multiplier: 2.5
+  min_document_tokens: 30    # a document must survive preprocessing with this many tokens
+
+  wikinews:
+    base_url: "https://en.wikinews.org"
+    licence: "CC BY 2.5"
+    licence_url: "https://creativecommons.org/licenses/by/2.5/"
+    # Only /wiki/ paths are used: en.wikinews.org/robots.txt allows /wiki/ while
+    # disallowing /w/ and /api/, so the MediaWiki API is off limits to us.
+    # Additional subcategory pages to follow from each named category. Set to 0
+    # because the categories below are already specific; raising it re-introduces
+    # the alphabetical-window bias described in WikinewsCollector._candidates.
+    subcategory_pages: 0
+
+    # WHY named subcategories rather than the three top-level ones. Wikinews'
+    # top-level categories are too broad to serve as ground-truth labels:
+    # "Economy and business" contains aviation accidents and mine disasters, and
+    # "Politics and conflicts" is really two subjects, so an early run produced a
+    # war-reporting cluster and merged economics with entertainment (ARI 0.19).
+    # Worse, the top-level categories share subcategories outright -- G7, G8,
+    # G20, World Trade Organization and International aid sit under BOTH Economy
+    # and Politics; Media, Protests, Lotteries and Tourism under Culture and
+    # another -- so a document's "true" label would be decided by read order.
+    #
+    # The lists below were chosen a priori from the subcategory names for
+    # topical denotation, before any clustering result was seen, and every
+    # category that appears under more than one of the three headings was
+    # excluded by construction. Article-level overlap is still removed at
+    # collection time.
+    categories:
+      economics:
+        - "Category:Companies"
+        - "Category:Stock_market"
+        - "Category:Currency"
+        - "Category:Bankruptcy"
+        - "Category:Economists"
+        - "Category:Import_and_export"
+        - "Category:Real_estate"
+        - "Category:Labor"
+        - "Category:Antitrust"
+        - "Category:Businesspeople"
+        - "Category:Cryptocurrency"
+        - "Category:World_Bank"
+        - "Category:International_Monetary_Fund"
+        - "Category:2008_financial_crisis"
+      entertainment:
+        - "Category:Film"
+        - "Category:Music"
+        - "Category:Television"
+        - "Category:Theatre"
+        - "Category:Comedy"
+        - "Category:Literature"
+        - "Category:Art"
+        - "Category:Dance"
+        - "Category:Anime"
+        - "Category:Comics"
+        - "Category:Acting"
+        - "Category:Awards"
+        - "Category:Radio"
+        - "Category:Games"
+      politics:
+        - "Category:Elections"
+        - "Category:Legislatures"
+        - "Category:Politicians"
+        - "Category:Political_parties"
+        - "Category:Impeachment"
+        - "Category:Immigration"
+        - "Category:Gun_politics"
+        - "Category:Free_speech"
+        - "Category:Human_rights"
+        - "Category:Social_welfare"
+        - "Category:Political_consultants"
+        - "Category:Nationalism"
+
+# ---------------------------------------------------------------------------
+# Task 1: scheduled recrawl
+# ---------------------------------------------------------------------------
+schedule:
+  # Weekly, at a quiet hour for the host rather than a convenient one for us.
+  day_of_week: "sun"
+  hour: 3
+  minute: 30
+  timezone: "UTC"
+  misfire_grace_seconds: 3600   # a missed run still executes if the machine was asleep
+
+# ---------------------------------------------------------------------------
+# Task 1: ranking
+# ---------------------------------------------------------------------------
+search:
+  default_ranker: "bm25"        # bm25 | tfidf -- switchable per query
+  snippet_words: 44
+
+  # A term in the title is stronger evidence of aboutness than the same term in
+  # an abstract, which is stronger than a term that merely happens to be part of
+  # someone's name. The title:abstract ratio of 3:1 is the conventional starting
+  # point; authors are deliberately low rather than zero so that searching for a
+  # researcher still finds their work, without an author whose surname is an
+  # ordinary word ("Hunt", "Green") outranking papers about that word.
+  field_weights:
+    title: 3.0
+    abstract: 1.0
+    authors: 0.6
+    keywords: 1.5
+
+  bm25:
+    k1: 1.2                     # saturation; 1.2-2.0 is the usual range
+    # Per-field length normalisation. Titles are short and their length carries
+    # little information about aboutness, so b is low; abstracts vary far more,
+    # so they get close to full normalisation.
+    field_b:
+      title: 0.3
+      abstract: 0.75
+      authors: 0.4
+      keywords: 0.4
+
+# ---------------------------------------------------------------------------
+# Task 2: vectorisation and clustering
+# ---------------------------------------------------------------------------
+clustering:
+  vectoriser:
+    min_df: 2               # a term in one document cannot discriminate between clusters
+    max_df: 0.5             # terms in >half the corpus behave like corpus-specific stopwords
+    sublinear_tf: true      # 1+log(tf); matches the damping used in the Task 1 ranker
+    use_idf: true
+  kmeans:
+    n_init: 10              # k-means is initialisation-sensitive; restart and keep the best
+    max_iter: 300
+    init: "k-means++"
+  select_k:
+    k_min: 2
+    k_max: 10
+    silhouette_metric: "cosine"
+  top_terms_per_cluster: 10
+  n_components_lsa: 100     # truncated SVD width for the LSA comparison arm
+
+# ---------------------------------------------------------------------------
+# Web UI
+# ---------------------------------------------------------------------------
+web:
+  host: "127.0.0.1"
+  port: 5000
+  debug: false

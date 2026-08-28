@@ -1,0 +1,19 @@
+# Pinned to the versions this project was developed and evaluated against, so a
+# marker reproduces the reported numbers rather than approximately similar ones.
+beautifulsoup4==4.15.0
+lxml==6.1.1
+requests==2.34.2
+PyYAML==6.0.3
+nltk==3.10.2
+numpy==1.26.4
+scipy==1.15.3
+scikit-learn==1.7.2
+matplotlib==3.10.9
+joblib==1.5.3
+Flask==3.1.3
+APScheduler==3.11.3
+pytest==9.1.1
+feedparser==6.0.14
+# Report and figure tooling: build_report.py, docx_style.py, tools/render.py
+python-docx==1.2.0
+Pillow==12.3.0

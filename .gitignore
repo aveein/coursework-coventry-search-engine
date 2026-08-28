@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+get-pip.py
+
+# Conditional-request caches. These hold the raw HTML bodies stored beside their
+# ETag/Last-Modified validators so a re-crawl can answer 304 without losing the
+# document. They are 141 MB together and are reproducible by re-running the
+# crawl, so they stay out of the repository.
+#
+# The *outputs* of the crawl are committed: data/corpus/, data/models/ and
+# data/results/ are all present, so search, clustering and the report build run
+# immediately on a fresh clone without waiting ~2 hours for the polite crawl.
+data/http_cache_pureportal/
+data/http_cache_collect/
+data/http_cache_pureportal.json
+data/http_cache_collect.json
+
+# Local editor / OS noise
+.vscode/
+.idea/
+.DS_Store
