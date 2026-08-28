@@ -1,0 +1,23 @@
+{
+  "checked": "2026-08-28",
+  "targets": [
+    {
+      "slug": "eec-school-of-energy-construction-and-environment",
+      "note": "linked in the brief's Task 1 URL",
+      "status": 404,
+      "title": "The page does not exist - Coventry University"
+    },
+    {
+      "slug": "school-of-economics-finance-and-accounting",
+      "note": "named in the brief's Task 1 prose",
+      "status": 404,
+      "title": "The page does not exist - Coventry University"
+    },
+    {
+      "slug": "centre-for-healthcare-and-community-transformation",
+      "note": "the organisation this system targets",
+      "status": 200,
+      "title": "Centre for Healthcare and Community Transformation - Coventry University"
+    }
+  ]
+}

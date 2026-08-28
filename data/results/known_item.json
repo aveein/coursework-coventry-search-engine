@@ -1,0 +1,51 @@
+{
+  "documents": 201,
+  "random_state": 42,
+  "depth": 50,
+  "arms": [
+    {
+      "arm": "title",
+      "terms": 4,
+      "rankers": {
+        "tfidf": {
+          "queries": 201,
+          "success_at_1": 0.9800995024875622,
+          "success_at_10": 1.0,
+          "mrr": 0.9900497512437811,
+          "median_rank_when_found": 1,
+          "not_found": 0
+        },
+        "bm25": {
+          "queries": 201,
+          "success_at_1": 0.9850746268656716,
+          "success_at_10": 1.0,
+          "mrr": 0.9925373134328358,
+          "median_rank_when_found": 1,
+          "not_found": 0
+        }
+      }
+    },
+    {
+      "arm": "abstract",
+      "terms": 4,
+      "rankers": {
+        "tfidf": {
+          "queries": 175,
+          "success_at_1": 0.11428571428571428,
+          "success_at_10": 0.7657142857142857,
+          "mrr": 0.2880131109724696,
+          "median_rank_when_found": 6.0,
+          "not_found": 1
+        },
+        "bm25": {
+          "queries": 175,
+          "success_at_1": 0.88,
+          "success_at_10": 1.0,
+          "mrr": 0.9242607709750567,
+          "median_rank_when_found": 1,
+          "not_found": 0
+        }
+      }
+    }
+  ]
+}
