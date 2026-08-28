@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}STW7071CEM{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="masthead">
+    <a class="brand" href="{{ url_for('index') }}">Coventry Vertical Search</a>
+    <nav>
+      <a href="{{ url_for('index') }}">Search</a>
+      <span class="nav-sep">·</span>
+      <a href="{{ url_for('cluster') }}">Document clustering</a>
+      <span class="nav-sep">·</span>
+      <a href="{{ url_for('judge') }}">Judge</a>
+    </nav>
+  </header>
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+  <footer>
+    <p>STW7071CEM Information Retrieval coursework. Corpus collected from sources that permit
+       reuse; see <code>data/corpus/provenance.jsonl</code> for per-document attribution.</p>
+  </footer>
+</body>
+</html>

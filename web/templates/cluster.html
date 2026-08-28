@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+{% block title %}Document clustering — STW7071CEM{% endblock %}
+
+{% block content %}
+<h1>Which cluster does this document belong to?</h1>
+<p class="lede">Paste a sentence or a short article. It is analysed with the same pipeline the
+   corpus was indexed with, projected into the fitted TF-IDF space, and assigned to the nearest
+   k-means centroid. The model is not refitted.</p>
+
+{% if model is none %}
+  <div class="notice error">
+    <strong>No fitted model found.</strong>
+    Run <code>python -m clustering.collect --source wikinews</code> then
+    <code>python -m clustering.evaluate</code> to build one.
+  </div>
+{% else %}
+
+<form method="post" action="{{ url_for('cluster') }}">
+  <textarea name="document" rows="7" placeholder="e.g. The central bank raised interest rates again as inflation stayed above target.">{{ text }}</textarea>
+  <div class="actions">
+    <button type="submit">Assign to cluster</button>
+    {% if elapsed_ms is not none %}<span class="timing">assigned in {{ '%.1f'|format(elapsed_ms) }} ms</span>{% endif %}
+  </div>
+</form>
+
+{% if prediction %}
+  {% if prediction.unrecognised %}
+    <div class="notice error">
+      <strong>No terms in this document appear in the training vocabulary.</strong>
+      The document vector is empty, so the assignment below is arbitrary and should not be trusted.
+    </div>
+  {% endif %}
+
+  <section class="result">
+    <h2>Cluster {{ prediction.cluster_id }} — <span class="cluster-name">{{ prediction.cluster_name }}</span></h2>
+    <p class="caveat">Cluster identifiers are arbitrary: k-means is unsupervised, so
+       cluster {{ prediction.cluster_id }} carries no meaning beyond the terms below. The name is
+       derived from the centroid's highest-weighted terms, never from the corpus labels.</p>
+
+    <h3>Defining terms of this cluster</h3>
+    <ul class="terms">
+      {% for term in prediction.top_terms %}<li>{{ term }}</li>{% endfor %}
+    </ul>
+
+    <h3>Similarity to every centroid</h3>
+    <table class="similarity">
+      <thead><tr><th>cluster</th><th>name</th><th>cosine similarity</th><th></th></tr></thead>
+      <tbody>
+      {% for cid, score in prediction.similarities.items()|sort(attribute='1', reverse=true) %}
+        <tr class="{{ 'winner' if cid == prediction.cluster_id }}">
+          <td>{{ cid }}</td>
+          <td>{{ model.cluster_names[cid] }}</td>
+          <td>{{ '%.4f'|format(score) }}</td>
+          <td class="bar"><span style="width: {{ (score * 100)|round(1) if score > 0 else 0 }}%"></span></td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    <p class="caveat">A narrow margin between the top two rows means the document sits near a
+       cluster boundary and the hard assignment is not well supported.</p>
+
+    {% if prediction.recognised_terms %}
+      <h3>Terms recognised from the training vocabulary</h3>
+      <p class="terms-inline">{{ prediction.recognised_terms|join(', ') }}</p>
+    {% endif %}
+  </section>
+{% endif %}
+
+<details class="model-card">
+  <summary>Fitted model</summary>
+  <dl>
+    <dt>k</dt><dd>{{ model_summary.k }}</dd>
+    <dt>training documents</dt><dd>{{ model_summary.training_documents }}</dd>
+    <dt>vocabulary size</dt><dd>{{ model_summary.features }}</dd>
+    <dt>random_state</dt><dd>{{ model_summary.random_state }}</dd>
+    <dt>normaliser</dt><dd>{{ model_summary.analyzer.normaliser }}</dd>
+    <dt>representation</dt><dd>{{ model_summary.representation.weighting }}, min_df={{ model_summary.representation.min_df }}, max_df={{ model_summary.representation.max_df }}</dd>
+  </dl>
+</details>
+
+{% endif %}
+{% endblock %}

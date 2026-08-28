@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{% block title %}{% if query %}{{ query }} — {% endif %}Coventry Vertical Search{% endblock %}
+
+{% block content %}
+<div class="search-hero {% if response %}compact{% endif %}">
+  <h1>Coventry Vertical Search</h1>
+  <p class="lede">Publications with at least one co-author from the {{ organisation }}.
+     {% if corpus_size %}<strong>{{ corpus_size }}</strong> indexed.{% endif %}</p>
+
+  <form method="get" action="{{ url_for('index') }}" class="searchbar">
+    <input type="search" name="q" value="{{ query }}" autofocus
+           placeholder='e.g. community health, or "mental health" in quotes'>
+    <button type="submit">Search</button>
+  </form>
+
+  <div class="ranker-toggle">
+    <span>Ranker:</span>
+    {% for option, label in [('bm25', 'BM25F'), ('tfidf', 'TF-IDF + cosine')] %}
+      <a class="{{ 'active' if ranker == option }}"
+         href="{{ url_for('index', q=query, ranker=option) }}">{{ label }}</a>
+    {% endfor %}
+    <span class="hint">Same query, same index — only the weighting model changes.</span>
+  </div>
+</div>
+
+{% if search_error %}
+  <div class="notice error">
+    <strong>Search unavailable.</strong> {{ search_error }}.
+    Run <code>python3 -m crawler.crawl</code> then <code>python3 -m indexer.build_index</code>.
+  </div>
+{% endif %}
+
+{% if response %}
+  <p class="result-count">
+    {{ response.total }} result{{ '' if response.total == 1 else 's' }}
+    ({{ '%.1f'|format(response.elapsed_ms) }} ms, {{ response.ranker }})
+    {%- if response.parsed and response.parsed.phrases %}
+      — phrase constraint: {% for p in response.parsed.phrases %}<code>{{ p|join(' ') }}</code>{% endfor %}
+    {%- endif %}
+  </p>
+
+  {% if response.total == 0 %}
+    <p class="empty">Nothing matched. A quoted phrase must appear with its words adjacent;
+       try removing the quotes to search the terms separately.</p>
+  {% endif %}
+
+  <ol class="results">
+    {% for result in response.results %}
+      <li class="result">
+        <a class="result-title" href="{{ result.url }}" target="_blank" rel="noopener">{{ result.title }}</a>
+        <p class="result-meta">
+          {% for author in result.authors %}
+            {%- if author.profile_url -%}
+              <a class="author internal" href="{{ author.profile_url }}" target="_blank" rel="noopener">{{ author.name }}</a>
+            {%- else -%}
+              <span class="author">{{ author.name }}</span>
+            {%- endif -%}
+            {{ ", " if not loop.last }}
+          {% endfor %}
+          {% if result.year %}<span class="year">· {{ result.year }}</span>{% endif %}
+          {% if result.publication_type %}<span class="type">· {{ result.publication_type }}</span>{% endif %}
+        </p>
+        <p class="snippet">{{ highlighted.get(result.doc_id, result.snippet)|safe }}</p>
+        <p class="result-foot">
+          <span class="score">score {{ result.score }}</span>
+          <a href="{{ result.url }}" target="_blank" rel="noopener">{{ result.url }}</a>
+        </p>
+      </li>
+    {% endfor %}
+  </ol>
+{% endif %}
+{% endblock %}

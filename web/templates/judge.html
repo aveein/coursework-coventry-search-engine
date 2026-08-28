@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% block title %}Relevance judging — STW7071CEM{% endblock %}
+
+{% block content %}
+{% if error %}
+  <div class="notice error"><strong>Nothing to judge.</strong> {{ error }}.</div>
+{% else %}
+<div class="judge-head">
+  <h1>Relevance judging</h1>
+  <p class="lede">Judge the <em>publication</em> against the query. You are not being shown
+     which ranker retrieved it, or at what rank — that is deliberate, so your judgement is
+     not anchored to the systems being compared.</p>
+  <div class="progress">
+    <div class="bar"><span style="width: {{ (100 * graded / total)|round(1) }}%"></span></div>
+    <span>{{ graded }} / {{ total }} judged</span>
+  </div>
+</div>
+
+{% if item %}
+  <section class="judge-card">
+    <p class="judge-query">Query: <strong>{{ item.query }}</strong></p>
+    <h2><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.title }}</a></h2>
+    <p class="judge-meta">{{ item.authors }}{% if item.year %} · {{ item.year }}{% endif %}</p>
+    {% if item.abstract %}
+      <p class="judge-abstract">{{ item.abstract[:900] }}{% if item.abstract|length > 900 %}…{% endif %}</p>
+    {% else %}
+      <p class="judge-abstract muted">No abstract was crawled for this record — judge on the
+         title and follow the link if you need more.</p>
+    {% endif %}
+
+    <div class="grade-buttons">
+      {% for value, (label, hint) in grades.items() %}
+        <form method="post" action="{{ url_for('judge_grade', position=item.index, grade=value) }}">
+          <button type="submit" class="grade grade-{{ value }}" data-key="{{ value }}">
+            <span class="num">{{ value }}</span>
+            <span class="label">{{ label }}</span>
+            <span class="hint">{{ hint }}</span>
+          </button>
+        </form>
+      {% endfor %}
+    </div>
+    {% if item.grade is not none %}
+      <p class="already">Currently graded <strong>{{ item.grade }}</strong> — choosing again overwrites it.</p>
+    {% endif %}
+    <p class="judge-nav">
+      {% if item.index > 0 %}<a href="{{ url_for('judge', position=item.index - 1) }}">← previous</a>{% endif %}
+      <a href="{{ url_for('judge', position=item.index + 1) }}">skip →</a>
+      <span class="muted">press 0, 1 or 2</span>
+    </p>
+  </section>
+{% else %}
+  <div class="notice">All {{ total }} judgements are complete. Run
+    <code>python3 -m search.evaluate</code> to score both rankers.</div>
+{% endif %}
+
+<details class="judge-progress">
+  <summary>Progress by query</summary>
+  <table class="similarity">
+    <thead><tr><th>query</th><th>judged</th><th>relevant so far</th></tr></thead>
+    <tbody>
+      {% for row in progress %}
+        <tr><td>{{ row.query }}</td><td>{{ row.done }} / {{ row.total }}</td><td>{{ row.relevant }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</details>
+
+<script>
+  document.addEventListener('keydown', function (event) {
+    if (event.target.tagName === 'INPUT' || event.target.tagName === 'TEXTAREA') return;
+    var button = document.querySelector('button.grade[data-key="' + event.key + '"]');
+    if (button) { event.preventDefault(); button.form.submit(); }
+  });
+</script>
+{% endif %}
+{% endblock %}
